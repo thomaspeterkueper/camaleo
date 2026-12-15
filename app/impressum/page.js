@@ -1,11 +1,10 @@
-import { operator as o, legalReviewed } from '../legal-data';
+import { operator as o } from '../legal-data';
 
 export const metadata = { title: 'Impressum' };
 
 export default function Impressum() {
   return <article className="wrap section legal">
     <h1>Impressum</h1>
-    {!legalReviewed && <p className="legal-notice">Entwurf zur Freigabe. Die Unternehmensangaben wurden aus dem bisherigen Impressum übernommen und müssen vor Veröffentlichung bestätigt werden.</p>}
     <h2>Angaben gemäß § 5 DDG</h2>
     <p>{o.name}<br/>Inhaber: {o.owner}<br/>{o.street}<br/>{o.city}<br/>{o.country}</p>
     <h2>Kontakt</h2>
