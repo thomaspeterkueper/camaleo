@@ -1,6 +1,6 @@
 # CAMALEO – MenschenMedienComputer
 
-Relaunch von https://www.camaleo.de/. Deutschsprachige B2B-Website für Microsoft 365, Hornetsecurity und Placetel.
+Relaunch von https://www.camaleo.de/. Deutschsprachige B2B-Website für IT-Beratung und digitale Lösungen. Acht Leistungsbereiche und separat zugeordnete Technologien (Microsoft 365, Hornetsecurity, Placetel, NinjaOne).
 
 ## Lokal
 Node.js 22 oder neuer. `npm install`, `npm run dev`, `npm run build`.
@@ -9,4 +9,4 @@ Next.js App Router, statische Inhalte, keine Datenbank erforderlich.
 ## Freigabe
 Die bestehende Website bleibt bis zur ausdrücklichen Freigabe unverändert. Kein DNS-Wechsel. Vorschau ist noindex; vor Veröffentlichung Impressum, Datenschutz, Kontaktdaten, tatsächliches Leistungsangebot, Markenrechte, Abhängigkeiten und Build prüfen. Keine unbestätigten Partnerstatus oder Logos. Kein Tracking, keine eingebetteten Drittanbieter und kein Kontaktformular im ersten Stand.
 
-Produktinhalte zentral in app/services.js; Quellenstand 15.12.2026. Änderungen per Review. Lockfile nach geprüfter Installation committen; keine Produktion ohne reproduzierbaren Build.
+Leistungsbereiche zentral in app/areas.js, Produktinhalte in app/services.js; Quellenstand 15.12.2026. Änderungen per Review. Lockfile nach geprüfter Installation committen; keine Produktion ohne reproduzierbaren Build.

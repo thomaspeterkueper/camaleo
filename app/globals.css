@@ -13,12 +13,11 @@ body{color:var(--brand-ink)}
 .button:hover{background:#16456a}
 .signal{border-color:#c4d8e8;background:radial-gradient(circle,#fff 0%,#e6f0f8 70%)}
 .orbit{border-color:#ccd8e2}
-.o1{border-left:4px solid var(--brand-computer)}
+.o1{border-left:4px solid var(--brand-people)}
 .o2{border-left:4px solid var(--brand-media)}
-.o3{border-left:4px solid var(--brand-people)}
-.service[href="/microsoft-365"]{border-top:4px solid var(--brand-computer)}
-.service[href="/hornetsecurity"]{border-top:4px solid var(--brand-media)}
-.service[href="/placetel"]{border-top:4px solid var(--brand-people)}
+.o3{border-left:4px solid var(--brand-computer)}
 .band{background:#f5f6f8}
 footer{background:#303943}
 @media(max-width:760px){.brand{flex-basis:240px}.brand img{max-width:240px}.nav nav{width:100%;gap:12px 20px}}
+
+.area-cards,.technology-cards{grid-template-columns:repeat(4,minmax(0,1fr))}.area-cards .service{min-height:260px}.area-cards h3,.technology-cards h3{margin-top:0;font-size:1.28rem}.technology-cards h3{margin-top:14px}.service{border-top:3px solid #dbe5e8}.service:hover{border-top-color:var(--brand-blue)}@media(max-width:1050px){.area-cards,.technology-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.area-cards,.technology-cards{grid-template-columns:1fr}.area-cards .service{min-height:0}}

@@ -1,22 +1,28 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { services } from '../services';
+import { areas } from '../areas';
 
+const entries = [...areas, ...services];
 export const dynamicParams = false;
-export function generateStaticParams() { return services.map(({slug}) => ({slug})); }
+export function generateStaticParams() { return entries.map(({slug}) => ({slug})); }
 export async function generateMetadata({params}) {
   const {slug} = await params;
-  const service = services.find(s => s.slug === slug);
-  if (!service) return {};
-  return {title: service.name, description: service.intro};
+  const entry = entries.find(s => s.slug === slug);
+  return entry ? {title: entry.name, description: entry.intro} : {};
 }
 export default async function ServicePage({params}) {
   const {slug} = await params;
-  const s = services.find(s => s.slug === slug);
+  const area = areas.find(a => a.slug === slug);
+  const s = entries.find(a => a.slug === slug);
   if (!s) notFound();
+  const related = area ? services.filter(p => area.products.includes(p.slug)) : areas.filter(a => a.products.includes(s.slug));
   return <>
-    <section className="hero"><div className="wrap"><Link className="back" href="/">← Alle Leistungen</Link><p className="eyebrow">{s.category} / {s.name}</p><h1>{s.headline}</h1><p className="lead">{s.intro}</p><a className="button" href="https://www.camaleo.de/">Beratung anfragen →</a></div></section>
-    <section className="wrap section"><h2>Unsere Beratungsthemen</h2><div className="topics">{s.topics.map(([title,description]) => <article key={title}><h3>{title}</h3><p>{description}</p></article>)}</div><p className="note">Funktionen und Lizenzumfang hängen vom gewählten Tarif und der Konfiguration ab. <a href={s.source}>Produktinformationen des Herstellers</a> (Stand: 15.12.2026).</p></section>
-    <section className="band"><div className="wrap section"><h2>Passende Ergänzungen</h2><div className="cards">{services.filter(other=>other.slug!==s.slug).map(other=><Link className="service" key={other.slug} href={'/'+other.slug}><span className="number">{other.category}</span><h3>{other.name}</h3><p>{other.headline}</p><span className="more">Mehr erfahren →</span></Link>)}</div></div></section>
+    <section className="hero"><div className="wrap"><Link className="back" href={area ? '/#leistungen' : '/#technologien'}>← {area ? 'Alle Leistungen' : 'Alle Technologien'}</Link><p className="eyebrow">{area ? 'Leistungsbereich' : 'Technologie'}</p><h1>{s.name}</h1><h2>{s.headline}</h2><p className="lead">{s.intro}</p><Link className="button" href="/#kontakt">Beratung anfragen →</Link></div></section>
+    <section className="wrap section"><h2>{area ? 'Unsere Schwerpunkte' : 'Unsere Beratungsthemen'}</h2><div className="topics">{s.topics.map(topic => {
+      const [title, description] = typeof topic === 'string' ? [topic, null] : topic;
+      return <article key={title}><h3>{title}</h3>{description && <p>{description}</p>}</article>;
+    })}</div>{!area && <p className="note">Funktionen und Lizenzumfang hängen vom gewählten Tarif und der Konfiguration ab. <a href={s.source}>Produktinformationen des Herstellers</a> (Stand: 15.12.2026).</p>}</section>
+    {related.length > 0 && <section className="band"><div className="wrap section"><h2>{area ? 'Passende Technologien' : 'Zugehörige Leistungen'}</h2><div className="cards">{related.map(other=><Link className="service" key={other.slug} href={'/'+other.slug}><h3>{other.name}</h3><p>{other.headline}</p><span className="more">Mehr erfahren →</span></Link>)}</div></div></section>}
   </>;
 }

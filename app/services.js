@@ -37,5 +37,17 @@ export const services = [
       ['KI-Telefonassistenz', 'Placetel AI für ausgewählte Anrufprozesse prüfen; Transparenz und Datenschutz berücksichtigen.']
     ],
     source: 'https://www.placetel.de/cloud-telefonanlage'
+  },
+  {
+    slug: 'ninjaone', number: '04', name: 'NinjaOne / NinjaRMM', category: 'IT-Betreuung & Monitoring',
+    headline: 'IT-Systeme zentral überwachen und verwalten.',
+    intro: 'NinjaOne RMM unterstützt die Überwachung, Fernwartung und Verwaltung von Endgeräten. Gemeinsam lassen sich geeignete Richtlinien, Wartungsprozesse und Verantwortlichkeiten definieren.',
+    topics: [
+      ['Monitoring', 'Gerätezustände und wichtige Systemereignisse erfassen und Benachrichtigungen sinnvoll konfigurieren.'],
+      ['Patchmanagement', 'Updates anhand abgestimmter Richtlinien und Wartungsfenster verwalten.'],
+      ['Fernwartung', 'Autorisierte Unterstützung und Fernzugriff mit geeigneten Zugriffskontrollen organisieren.'],
+      ['Automatisierung', 'Wiederkehrende Wartungsaufgaben und Softwarebereitstellung standardisieren.']
+    ],
+    source: 'https://www.ninjaone.com/de/rmm/'
   }
 ];
