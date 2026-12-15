@@ -2,7 +2,7 @@
 
 - [ ] Unternehmensdaten und Ansprechpartner aus Bestand bestätigen.
 - [ ] Impressum und Datenschutzerklärung unter geltendem Recht prüfen und veröffentlichungsreif erstellen; in Navigation einbinden.
-- [ ] Tatsächliche Leistungen und Partnerstatus zu Microsoft, Hornetsecurity und Placetel bestätigen. Keine Herstellerlogos ohne Freigabe.
+- [ ] Tatsächliche Leistungen und Partnerstatus zu Microsoft, Hornetsecurity, Placetel, NinjaOne und Ubiquiti bestätigen. Keine Herstellerlogos ohne Freigabe.
 - [ ] Installations- und Lockfile-Erstellung, Dependency-Audit, Build, responsive und Tastaturtests, Linkcheck.
 - [ ] Vercel-Preview zunächst geschützt; keine Produktionsdomain zuordnen.
 - [ ] Kontaktpfad auf bestätigte Kontaktadresse umstellen, Links zur alten Website ersetzen; kein Formular ohne Datenschutzkonzept.

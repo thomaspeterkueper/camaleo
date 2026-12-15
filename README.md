@@ -1,6 +1,6 @@
 # CAMALEO – MenschenMedienComputer
 
-Relaunch von https://www.camaleo.de/. Deutschsprachige B2B-Website für IT-Beratung und digitale Lösungen. Acht Leistungsbereiche und separat zugeordnete Technologien (Microsoft 365, Hornetsecurity, Placetel, NinjaOne).
+Relaunch von https://www.camaleo.de/. Deutschsprachige B2B-Website für IT-Beratung und digitale Lösungen. Acht Leistungsbereiche und separat zugeordnete Technologien (Microsoft 365, Hornetsecurity, Placetel, NinjaOne, Ubiquiti UniFi).
 
 ## Lokal
 Node.js 22 oder neuer. `npm install`, `npm run dev`, `npm run build`.

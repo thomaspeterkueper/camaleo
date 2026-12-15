@@ -59,15 +59,20 @@ export const areas = [
   },
   {
     "slug": "it-infrastruktur",
-    "name": "IT-Infrastruktur",
+    "name": "IT-Infrastruktur & Netzwerktechnik",
     "headline": "Eine tragfähige technische Basis",
-    "intro": "Netzwerke, WLAN, Server und hybride Umgebungen anhand der betrieblichen Anforderungen konzipieren.",
+    "intro": "Unternehmensnetzwerke mit Ubiquiti UniFi planen, einrichten und betreuen – ergänzt durch passende Server und hybride Infrastruktur.",
     "topics": [
-      "Netzwerk- und WLAN-Planung",
-      "Server und Virtualisierung",
-      "Segmentierung und Verfügbarkeit"
+      "UniFi-Netzwerkplanung und WLAN-Ausleuchtung",
+      "Managed Switching, PoE und strukturierte Netzwerke",
+      "VLAN-Segmentierung, Gast- und IoT-Netze",
+      "Firewall, VPN und Standortvernetzung",
+      "Ausfallsicherheit und Dual-WAN",
+      "Server und Virtualisierung"
     ],
-    "products": []
+    "products": [
+      "unifi"
+    ]
   },
   {
     "slug": "it-consulting",

@@ -49,5 +49,19 @@ export const services = [
       ['Automatisierung', 'Wiederkehrende Wartungsaufgaben und Softwarebereitstellung standardisieren.']
     ],
     source: 'https://www.ninjaone.com/de/rmm/'
+  },
+  {
+    slug: 'unifi', number: '05', name: 'Ubiquiti UniFi', category: 'IT-Infrastruktur & Netzwerktechnik',
+    headline: 'Professionelle Netzwerke zentral verwalten.',
+    intro: 'UniFi verbindet Gateways, Switches und WLAN-Access-Points in einer gemeinsamen Verwaltungsplattform. CAMALEO plant und integriert die Komponenten entsprechend Standort, Sicherheitsbedarf und Verfügbarkeit.',
+    topics: [
+      ['Planung und WLAN', 'Netzwerkbestand, Abdeckung, Kapazität und geeignete Access-Points für Büro, Gewerbe und mehrere Standorte bewerten.'],
+      ['Switching und PoE', 'Managed Switches, Uplinks und Stromversorgung für Access-Points und weitere Netzwerkgeräte dimensionieren.'],
+      ['Netzwerksegmentierung', 'VLANs, Gastnetzwerke, IoT-Netze und 802.1X-Authentifizierung nach Anforderungen und Geräteunterstützung planen.'],
+      ['Gateways und Firewall', 'Routing, Firewall-Regeln und IDS/IPS abhängig von Gerätemodell und Durchsatzanforderungen abstimmen.'],
+      ['Standortvernetzung und Ausfallsicherheit', 'Site-to-Site-VPN und Dual-WAN mit Failover für geeignete Gateways konzipieren.'],
+      ['Betrieb und Dokumentation', 'Zentrale Verwaltung, Monitoring, Updates, Konfigurationssicherung und Fehleranalyse organisieren.']
+    ],
+    source: 'https://ui.com/eu/de/cloud-gateways'
   }
 ];

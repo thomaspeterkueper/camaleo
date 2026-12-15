@@ -50,7 +50,7 @@ jobs:
             if curl -fsS http://127.0.0.1:3000/ > /dev/null; then break; fi
             sleep 1
           done
-          for route in / /microsoft-365 /hornetsecurity /placetel /ninjaone /cloud-modern-workplace /it-sicherheit /it-betreuung /kommunikation /it-infrastruktur /it-consulting /websites-software /ki-automatisierung; do
+          for route in / /microsoft-365 /hornetsecurity /placetel /ninjaone /unifi /cloud-modern-workplace /it-sicherheit /it-betreuung /kommunikation /it-infrastruktur /it-consulting /websites-software /ki-automatisierung; do
             curl -fsS "http://127.0.0.1:3000$route" > /tmp/camaleo-page.html
             grep -q 'CAMALEO' /tmp/camaleo-page.html
             grep -q 'noindex' /tmp/camaleo-page.html
