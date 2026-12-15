@@ -58,5 +58,5 @@ jobs:
             grep -q 'href="/datenschutz"' /tmp/camaleo-page.html
           done
           curl -fsS http://127.0.0.1:3000/ > /tmp/camaleo-home.html
-          node -e 'const s=require("fs").readFileSync("/tmp/camaleo-home.html","utf8");for(const c of ["people","media","computer"]){if((s.match(new RegExp("decision-card claim-"+c,"g"))||[]).length!==3)process.exit(1)}'
+          node -e 'const s=require("fs").readFileSync("/tmp/camaleo-home.html","utf8");for(const c of ["people","media","computer"]){if((s.match(new RegExp("class=\\x22service decision-card claim-"+c+"\\x22","g"))||[]).length!==3)process.exit(1)}'
           test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:3000/nicht-vorhanden)" = 404
