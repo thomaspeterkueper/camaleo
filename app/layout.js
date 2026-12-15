@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { services } from './services';
 import './globals.css';
 
@@ -11,7 +12,7 @@ export default function RootLayout({ children }) {
   return <html lang="de"><body>
     <a className="skip" href="#main">Zum Inhalt</a>
     <header className="header"><div className="wrap nav">
-      <Link href="/" className="brand">CAMALEO<span>MenschenMedienComputer</span></Link>
+      <Link href="/" className="brand"><Image src="/brand/camaleo-logo.webp" alt="CAMALEO – menschen medien computer" width={550} height={146} unoptimized priority /></Link>
       <nav aria-label="Hauptnavigation">{services.map(s => <Link key={s.slug} href={'/' + s.slug}>{s.name}</Link>)}</nav>
     </div></header>
     <main id="main">{children}</main>
