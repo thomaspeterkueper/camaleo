@@ -1,7 +1,8 @@
+import { pageMetadata } from '../seo';
 import Link from 'next/link';
 import { operator as o } from '../legal-data';
 
-export const metadata = { title: 'Datenschutzerklärung' };
+export const metadata = pageMetadata('Datenschutzerklärung', 'Informationen zur Verarbeitung personenbezogener Daten auf der CAMALEO-Website.', '/datenschutz');
 
 export default function Datenschutz() {
   return <article className="wrap section legal">

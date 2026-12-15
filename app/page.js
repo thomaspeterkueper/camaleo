@@ -1,6 +1,9 @@
 import Link from 'next/link';
 import { services } from './services';
 import { areas } from './areas';
+import { pageMetadata, siteDescription } from './seo';
+
+export const metadata = pageMetadata('IT-Beratung und IT-Dienstleistungen für Unternehmen', siteDescription, '/');
 
 export default function Home() {
   return <>
@@ -17,6 +20,7 @@ export default function Home() {
     </section>
     <section id="technologien" className="band"><div className="wrap section"><p className="eyebrow">Technologien im Einsatz</p><h2>Werkzeuge für passende Lösungen.</h2><p className="lead">Die Anforderungen bestimmen die Technologie – nicht umgekehrt.</p><div className="cards technology-cards">{services.map(s => <Link className="service" key={s.slug} href={'/' + s.slug}><span className="number">{s.category}</span><h3>{s.name}</h3><p>{s.headline}</p><span className="more">Produkt kennenlernen →</span></Link>)}</div></div></section>
     <section className="wrap section"><p className="eyebrow">Vom Bedarf zum Betrieb</p><h2>IT sinnvoll weiterentwickeln.</h2><div className="steps">{[['01','Verstehen','Anforderungen, Bestand und Risiken erfassen.'],['02','Planen','Lösungen, Lizenzen und Migration abstimmen.'],['03','Umsetzen','Einrichtung, Dokumentation und Betrieb vorbereiten.']].map(([n,t,d]) => <div key={n}><span className="number">{n}</span><h3>{t}</h3><p>{d}</p></div>)}</div></section>
+    <section className="wrap section"><p className="eyebrow">Wissen &amp; Praxis</p><h2>Antworten auf Ihre IT-Fragen.</h2><p className="lead">Datensicherung, Betrugsschutz, Betreuung, Netzwerk und KI verständlich erklärt.</p><Link className="button" href="/wissen">Zu den Praxisfragen →</Link></section>
     <section id="kontakt" className="band"><div className="wrap section"><h2>Was möchten Sie verbessern?</h2><p className="lead">Wir betrachten Ihr Vorhaben im Zusammenhang mit Ihrer bestehenden IT.</p><a className="button" href="https://www.camaleo.de/">Kontakt über die bestehende Website →</a></div></section>
   </>;
 }
