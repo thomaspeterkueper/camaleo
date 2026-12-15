@@ -1,6 +1,7 @@
 export const services = [
   {
-    slug: 'microsoft-365', number: '01', name: 'Microsoft 365', category: 'Modern Workplace',
+    slug: 'microsoft-365',
+    businessBenefit: "Ihre Mitarbeiter können auf freigegebene Dateien und Kommunikation zugreifen, während Zugriffsrechte, Geräte und Lizenzen zentral abgestimmt werden. So lassen sich Zusammenarbeit und Schutz von Firmendaten gemeinsam planen.", number: '01', name: 'Microsoft 365', category: 'Modern Workplace',
     headline: 'Zusammenarbeiten. Sicher und von überall.',
     intro: 'Microsoft 365 verbindet Kommunikation, Dokumente, Identitäten und Geräte. Entscheidend ist, dass diese Dienste zu Ihren Arbeitsabläufen passen und sicher eingerichtet sind.',
     topics: [
@@ -10,10 +11,12 @@ export const services = [
       ['Lizenzen und Migration', 'Business Basic, Standard und Premium bedarfsgerecht vergleichen; Migration und laufende Administration planen.'],
       ['KI im Arbeitsalltag', 'Copilot-Einsatz, Berechtigungen und Datenschutz vor der Einführung prüfen.']
     ],
+    additionalSources: [{label: 'Microsoft Learn: Microsoft 365 Backup', url: 'https://learn.microsoft.com/de-de/microsoft-365/backup/backup-overview'}],
     source: 'https://www.microsoft.com/de-de/security/business/microsoft365-business-premium'
   },
   {
-    slug: 'hornetsecurity', number: '02', name: 'Hornetsecurity', category: 'Cybersecurity',
+    slug: 'hornetsecurity',
+    businessBenefit: "E-Mail-Schutz, Schulungen und zusätzliche Datensicherung können das Risiko von Betrug und Datenverlust reduzieren. Wir stimmen die benötigten Funktionen auf Ihren Betrieb ab und planen die Wiederherstellung vor einem Vorfall.", number: '02', name: 'Hornetsecurity', category: 'Cybersecurity',
     headline: 'Schutz für Kommunikation und Unternehmensdaten.',
     intro: 'Microsoft 365 braucht ein Sicherheitskonzept, das auch Wiederherstellung, menschliche Fehler und E-Mail-Bedrohungen berücksichtigt. Hornetsecurity bietet ergänzende Dienste für diese Aufgaben.',
     topics: [
@@ -23,10 +26,12 @@ export const services = [
       ['Security Awareness', 'Schulungen und Phishing-Simulationen passend zum Unternehmen auswählen.'],
       ['365 Total Protection', 'Leistungsumfang der verfügbaren Pakete vergleichen und mit vorhandenen Microsoft-Sicherheitsfunktionen abstimmen.']
     ],
+    additionalSources: [{label: '365 Total Backup: unterstützte Sicherungsinhalte', url: 'https://support.hornetsecurity.com/hc/en-us/articles/19687847835793-What-Office365-features-do-you-support-backing-up'}],
     source: 'https://www.hornetsecurity.com/de/services/365-total-protection/'
   },
   {
-    slug: 'placetel', number: '03', name: 'Placetel', category: 'Cloud-Telefonie',
+    slug: 'placetel',
+    businessBenefit: "Kunden erreichen Ihre Mitarbeiter über die vereinbarten Rufnummern und Arbeitsplätze. Die Cloud-Telefonie lässt sich bei Veränderungen im Unternehmen anpassen.", number: '03', name: 'Placetel', category: 'Cloud-Telefonie',
     headline: 'Erreichbar bleiben. Unabhängig vom Standort.',
     intro: 'Eine Cloud-Telefonanlage kann Büro, Homeoffice und weitere Standorte verbinden. Die passende Lösung richtet sich nach Rufnummern, Endgeräten, Arbeitsabläufen und vorhandener IT.',
     topics: [
@@ -39,7 +44,8 @@ export const services = [
     source: 'https://www.placetel.de/cloud-telefonanlage'
   },
   {
-    slug: 'ninjaone', number: '04', name: 'NinjaOne / NinjaRMM', category: 'IT-Betreuung & Monitoring',
+    slug: 'ninjaone',
+    businessBenefit: "Sie erhalten einen Überblick über den Zustand Ihrer betreuten Geräte und können Wartung, Sicherheitsupdates und Unterstützung planbarer organisieren.", number: '04', name: 'NinjaOne / NinjaRMM', category: 'IT-Betreuung & Monitoring',
     headline: 'IT-Systeme zentral überwachen und verwalten.',
     intro: 'NinjaOne RMM unterstützt die Überwachung, Fernwartung und Verwaltung von Endgeräten. Gemeinsam lassen sich geeignete Richtlinien, Wartungsprozesse und Verantwortlichkeiten definieren.',
     topics: [
@@ -51,7 +57,8 @@ export const services = [
     source: 'https://www.ninjaone.com/de/rmm/'
   },
   {
-    slug: 'unifi', number: '05', name: 'Ubiquiti UniFi', category: 'IT-Infrastruktur & Netzwerktechnik',
+    slug: 'unifi',
+    businessBenefit: "Ein auf Ihren Standort abgestimmtes Netzwerk unterstützt zuverlässige Arbeitsabläufe, ermöglicht getrennte Gastzugänge und kann bei passenden Komponenten auf einen zweiten Internetanschluss ausweichen.", number: '05', name: 'Ubiquiti UniFi', category: 'IT-Infrastruktur & Netzwerktechnik',
     headline: 'Professionelle Netzwerke zentral verwalten.',
     intro: 'UniFi verbindet Gateways, Switches und WLAN-Access-Points in einer gemeinsamen Verwaltungsplattform. CAMALEO plant und integriert die Komponenten entsprechend Standort, Sicherheitsbedarf und Verfügbarkeit.',
     topics: [
