@@ -21,3 +21,5 @@ footer{background:#303943}
 @media(max-width:760px){.brand{flex-basis:240px}.brand img{max-width:240px}.nav nav{width:100%;gap:12px 20px}}
 
 .area-cards,.technology-cards{grid-template-columns:repeat(4,minmax(0,1fr))}.area-cards .service{min-height:260px}.area-cards h3,.technology-cards h3{margin-top:0;font-size:1.28rem}.technology-cards h3{margin-top:14px}.service{border-top:3px solid #dbe5e8}.service:hover{border-top-color:var(--brand-blue)}@media(max-width:1050px){.area-cards,.technology-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.area-cards,.technology-cards{grid-template-columns:1fr}.area-cards .service{min-height:0}}
+
+.legal{max-width:900px}.legal h1{font-size:clamp(2rem,4vw,3rem)}.legal h2{font-size:1.35rem;margin-top:2rem}.legal p{max-width:75ch}.legal-notice{border-left:4px solid var(--brand-people);padding:12px 16px;background:#fff8e9;color:#303943}.legal-nav{gap:12px 20px;align-items:center}.legal a{text-decoration:underline;text-underline-offset:3px}

@@ -15,6 +15,6 @@ export default function RootLayout({ children }) {
       <nav aria-label="Hauptnavigation"><Link href="/#leistungen">Leistungen</Link><Link href="/#technologien">Technologien</Link><Link href="/it-consulting">Consulting</Link><Link href="/#kontakt">Kontakt</Link></nav>
     </div></header>
     <main id="main">{children}</main>
-    <footer><div className="wrap footer"><div><strong>CAMALEO</strong><p>MenschenMedienComputer · Website-Entwurf</p></div><a href="https://www.camaleo.de/">Bestehende Website und Kontakt</a></div></footer>
+    <footer><div className="wrap footer"><div><strong>CAMALEO</strong><p>MenschenMedienComputer · Website-Entwurf</p></div><nav className="legal-nav" aria-label="Rechtliche Informationen"><a href="https://www.camaleo.de/">Bestehende Website und Kontakt</a><Link href="/impressum">Impressum</Link><Link href="/datenschutz">Datenschutz</Link></nav></div></footer>
   </body></html>;
 }
