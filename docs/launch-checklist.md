@@ -9,6 +9,9 @@
 - [ ] Installations- und Lockfile-Erstellung, Dependency-Audit, Build, responsive und Tastaturtests, Linkcheck.
 - [ ] Vercel-Preview zunächst geschützt; keine Produktionsdomain zuordnen.
 - [ ] Kontaktpfad auf bestätigte Kontaktadresse umstellen, Links zur alten Website ersetzen; kein Formular ohne Datenschutzkonzept.
-- [ ] SEO, Canonical, Sitemap, Weiterleitungen alter URLs nach Bestandsaufnahme; noindex erst zur expliziten Freigabe entfernen.
+- [x] SEO/GEO: individuelle Metadaten, Canonical-Logik, JSON-LD, Sitemap, robots.txt, experimentelles llms.txt, FAQ und Wissen & Praxis vorbereitet.
+- [ ] P0: Indexierung nur nach Rechtsfreigabe und expliziter Domainumstellung (legalReviewed=true, CAMALEO_PUBLIC_INDEXING=true, VERCEL_ENV=production). Vorschau bleibt gesperrt.
+- [ ] Kanonische Domain www.camaleo.de, alte URLs/Weiterleitungen, Unternehmensangaben und regionales Tätigkeitsgebiet bestätigen; Live-URLs prüfen.
+- [ ] Nach Go-live: Search Console und Bing Webmaster Tools verifizieren, Sitemap einreichen, Google-KI-Suche-Einstellungen prüfen, IndexNow optional aktivieren; keine Vorschau-URLs melden.
 - [ ] DNS-Umschaltung, Zertifikat, Rollback und Monitoring separat freigeben.
 - [ ] Fachartikel-Redaktionsprozess, Quellen-Review und Governance-Anbindung ergänzen.
