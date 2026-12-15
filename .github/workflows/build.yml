@@ -50,7 +50,7 @@ jobs:
             if curl -fsS http://127.0.0.1:3000/ > /dev/null; then break; fi
             sleep 1
           done
-          for route in / /microsoft-365 /hornetsecurity /placetel /ninjaone /unifi /cloud-modern-workplace /datensicherung /it-sicherheit /it-betreuung /kommunikation /it-infrastruktur /it-consulting /websites-software /ki-automatisierung /impressum /datenschutz; do
+          for route in / /microsoft-365 /hornetsecurity /placetel /ninjaone /unifi /cloud-modern-workplace /datensicherung /it-sicherheit /it-betreuung /kommunikation /it-infrastruktur /it-consulting /websites-software /ki-automatisierung /wissen /impressum /datenschutz; do
             curl -fsS "http://127.0.0.1:3000$route" > /tmp/camaleo-page.html
             grep -q 'CAMALEO' /tmp/camaleo-page.html
             grep -q 'noindex' /tmp/camaleo-page.html
@@ -59,4 +59,10 @@ jobs:
           done
           curl -fsS http://127.0.0.1:3000/ > /tmp/camaleo-home.html
           node -e 'const s=require("fs").readFileSync("/tmp/camaleo-home.html","utf8");for(const c of ["people","media","computer"]){if((s.match(new RegExp("class=\\x22service decision-card claim-"+c+"\\x22","g"))||[]).length!==3)process.exit(1)}'
+          curl -fsS http://127.0.0.1:3000/robots.txt | grep -q 'Disallow: /'
+          curl -fsS http://127.0.0.1:3000/sitemap.xml > /tmp/camaleo-sitemap.xml
+          ! grep -q '<loc>' /tmp/camaleo-sitemap.xml
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:3000/llms.txt)" = 404
+          curl -fsS http://127.0.0.1:3000/datensicherung > /tmp/camaleo-backup.html
+          grep -q 'Häufige Fragen' /tmp/camaleo-backup.html
           test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:3000/nicht-vorhanden)" = 404
