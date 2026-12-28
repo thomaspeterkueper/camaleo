@@ -7,7 +7,7 @@ export default function Home() {
     <section className="hero"><div className="wrap hero-grid">
       <div><p className="eyebrow">IT-Beratung und digitale Lösungen für Unternehmen</p>
         <h1>Menschen. Medien. Computer.</h1>
-        <p className="lead">Von der IT-Strategie über sichere Infrastruktur und laufende Betreuung bis zur individuellen Website: Technologie soll zu den Menschen und Aufgaben Ihres Unternehmens passen.</p>
+        <p className="lead">Von der IT-Strategie über sichere Infrastruktur und laufende Betreuung bis zu individuellen Websites, Software und KI-Beratung: Technologie soll zu den Menschen und Aufgaben Ihres Unternehmens passen.</p>
         <a className="button" href="#leistungen">Leistungen entdecken <span aria-hidden="true">→</span></a>
       </div>
       <div className="signal" aria-hidden="true"><div className="signal-core">IT<span>vernetzt.</span></div><span className="orbit o1">Menschen</span><span className="orbit o2">Medien</span><span className="orbit o3">Computer</span></div>

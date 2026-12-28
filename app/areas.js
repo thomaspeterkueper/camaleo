@@ -276,31 +276,47 @@ export const areas = [
   },
   {
     "slug": "ki-automatisierung",
-    "name": "Künstliche Intelligenz sinnvoll nutzen",
-    "headline": "Wo bringt KI Ihnen heute wirklich etwas, und wo gefährdet sie vertrauliche Daten?",
-    "intro": "Wir prüfen mit Ihnen, welche Aufgaben sich sinnvoll automatisieren lassen, klären vorab, welche Daten die künstliche Intelligenz (KI) sehen darf (Datenschutz und Berechtigungen), und führen sie mit klaren Zuständigkeiten ein.",
+    "name": "KI-Beratung, AI Engineering & Automatisierung",
+    "headline": "Wie wird künstliche Intelligenz zu einem verlässlichen Werkzeug für Ihr Unternehmen?",
+    "intro": "Künstliche Intelligenz ist mehr als ein Chatbot. CAMALEO verbindet strategische KI-Beratung mit technischer Umsetzung: Wir identifizieren sinnvolle Anwendungsfälle, vergleichen geeignete Modelle und Plattformen und entwickeln bei Bedarf individuelle Assistenten und Automatisierungen. Datenschutz, Informationssicherheit, Kosten und überprüfbare Ergebnisse gehören von Anfang an zur Planung.",
     "topics": [
       [
-        "Ein geeigneter Anwendungsfall statt KI um jeden Preis",
-        "Wir betrachten wiederkehrende Aufgaben und prüfen, wo Automatisierung oder KI sinnvoll helfen kann. Nutzen, Aufwand, Fehlerfolgen und einfachere Alternativen gehören zur Entscheidung."
+        "KI-Strategie und Potenzialanalyse",
+        "Wir untersuchen Ihre Arbeitsabläufe, identifizieren geeignete Anwendungsfälle und priorisieren diese nach Nutzen, Aufwand und Risiko. Das Ergebnis kann eine Roadmap mit konkreten Pilotprojekten und Entscheidungskriterien sein."
       ],
       [
-        "Daten und Zugriffe vorab klären",
-        "Wir erfassen, welche Informationen verarbeitet werden sollen, wer darauf zugreifen darf und welche Systeme beteiligt sind. Vertraulichkeit, Datenschutz und notwendige Freigaben gehören in die Planung."
+        "Modelle, Werkzeuge und Betriebsformen vergleichen",
+        "Wir prüfen, ob beispielsweise Microsoft Copilot, ChatGPT, andere KI-Plattformen oder lokal betriebene Modelle zu Ihrem Bedarf passen. Datenverarbeitung, Qualität, Integrationsmöglichkeiten, Rechenbedarf und laufende Kosten fließen in die Auswahl ein."
       ],
       [
-        "Assistenten und Automatisierungen nachvollziehbar einführen",
-        "Wir planen einen abgegrenzten Test mit Beispielen aus dem Arbeitsalltag. Dabei klären wir, welche Aufgaben ein System selbst ausführen darf und wann eine menschliche Prüfung erforderlich ist."
+        "KI mit Unternehmenswissen verbinden",
+        "Wir planen Assistenten, die auf freigegebenes Unternehmenswissen zugreifen, etwa Dokumentationen, Handbücher oder interne Wissensbanken. Mithilfe einer gezielten Dokumentensuche (RAG) können Antworten auf passende Quellen gestützt werden. Zugriffsrechte und Quellenprüfung bleiben entscheidend."
       ],
       [
-        "Ergebnisse prüfen und Änderungen dokumentieren",
-        "Wir stimmen geeignete Qualitäts- und Sicherheitsprüfungen, Verantwortlichkeiten und Änderungsnachweise ab. Umfang und Grenzen einer internen Prüfung werden festgehalten; sie ist keine formale Zertifizierung."
+        "Individuelle Assistenten und KI-Agenten",
+        "Im AI Engineering entwickeln wir bedarfsgerechte Prototypen und Integrationen, beispielsweise zur internen Recherche, zur Vorbereitung von Dokumenten oder zur Bearbeitung wiederkehrender Aufgaben. Für Aktionen mit Auswirkungen auf Daten oder Geschäftsprozesse legen wir Freigabeschritte und Grenzen fest."
+      ],
+      [
+        "Geschäftsprozesse und Softwareentwicklung unterstützen",
+        "Wir prüfen, welche Arbeitsschritte sich durch klassische Automatisierung, KI oder eine Kombination sinnvoll vereinfachen lassen. Auch KI-gestützte Softwareentwicklung, Tests und technische Dokumentation können Teil eines abgestimmten Vorhabens sein."
+      ],
+      [
+        "Datenschutz, Sicherheit und KI-Governance",
+        "Wir erfassen Datenflüsse, Berechtigungen, beteiligte Anbieter und Verantwortlichkeiten. Gemeinsam planen wir Schutzmaßnahmen, nachvollziehbare Freigaben, Protokollierung und den Umgang mit fehlerhaften oder manipulierten Eingaben. Rechtliche Bewertungen erfolgen bei Bedarf mit entsprechend qualifizierten Fachleuten."
+      ],
+      [
+        "Qualität prüfen und Ergebnisse messbar machen",
+        "Wir definieren Testfälle und Bewertungskriterien, beispielsweise Antwortqualität, Fehlerfolgen, Zeitersparnis und Kosten. Ergebnisse, bekannte Grenzen und Änderungen werden dokumentiert. Eine solche interne Prüfung ersetzt keine formale Zertifizierung."
+      ],
+      [
+        "Einführung, Schulung und laufende Weiterentwicklung",
+        "Wir begleiten einen abgegrenzten Pilotbetrieb, vermitteln Mitarbeitern die Möglichkeiten und Grenzen der eingesetzten Werkzeuge und stimmen Zuständigkeiten für den späteren Betrieb ab. Erfahrungen aus dem Pilotprojekt helfen, über den weiteren Ausbau zu entscheiden."
       ]
     ],
     "products": [],
     "claim": "computer",
     "chip": null,
-    "question": "Wo bringt KI Ihnen heute wirklich etwas, und wo gefährdet sie vertrauliche Daten?",
-    "cardText": "Wir prüfen mit Ihnen, welche Aufgaben sich sinnvoll automatisieren lassen, klären vorab, welche Daten die künstliche Intelligenz (KI) sehen darf (Datenschutz und Berechtigungen), und führen sie mit klaren Zuständigkeiten ein."
+    "question": "Wo kann KI Ihnen wirklich Arbeit abnehmen – und wie behalten Sie die Kontrolle?",
+    "cardText": "Von der KI-Strategie über ChatGPT und Microsoft Copilot bis zu individuellen Assistenten und Agenten: Wir beraten Sie herstellerübergreifend, entwickeln passende Lösungen und planen deren sicheren Einsatz im Unternehmen."
   }
 ];
