@@ -1,5 +1,5 @@
 // Angaben aus dem bisherigen Impressum unter https://www.camaleo.de/.
-// Vor dem Livegang vom Inhaber bestätigen.
+// Telefon und E-Mail vom Inhaber bestätigt (28.12.2026), übrige Angaben vor dem Livegang bestätigen.
 export const operator = {
   name: 'CAMALEO – MenschenMedienComputer',
   owner: 'Thomas Küper',
