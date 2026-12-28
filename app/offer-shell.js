@@ -10,7 +10,7 @@ export default function OfferShell({ selected, children }) {
     </div></section>
     <div className="wrap offer-layout">
       <nav id="angebotsauswahl" className="offer-selector" aria-label="Beratungsangebot auswählen">
-        {consultingOffers.map(offer => <Link key={offer.slug} href={'/beratungsangebote/' + offer.slug} aria-current={selected === offer.slug ? 'page' : undefined}><span>{offer.name}</span><span aria-hidden="true">→</span></Link>)}
+        {consultingOffers.map(offer => <Link key={offer.slug} scroll={false} href={'/beratungsangebote/' + offer.slug} aria-current={selected === offer.slug ? 'page' : undefined}><span>{offer.name}</span><span aria-hidden="true">→</span></Link>)}
       </nav>
       <section className="offer-list" aria-label="Beratungsangebote im Detail">{children}</section>
     </div>
