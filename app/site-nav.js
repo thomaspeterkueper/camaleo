@@ -5,7 +5,7 @@ import { useEffect, useRef } from 'react';
 
 const links = [
   ['/#leistungen', 'Leistungen'], ['/#technologien', 'Technologien'], ['/it-consulting', 'Consulting'],
-  ['/wissen', 'Wissen & Praxis'], ['/#kontakt', 'Kontakt']
+  ['/wissen', 'Wissen & Praxis'], ['#kontakt', 'Kontakt']
 ];
 
 // Marks the menu item of the current page. On service pages in the colour of its term

@@ -28,7 +28,7 @@ export default async function OfferPage({params}) {
           <div className="offer-outcome"><h2>Was Sie erhalten</h2><ul>{offer.deliverables.map(item => <li key={item}>{item}</li>)}</ul></div>
         </div>
         <p className="offer-limits">{offer.limits}</p>
-        <div className="offer-actions"><Link className="button" href="/#kontakt" aria-label={`Kontakt zu ${offer.name}`}>Beratung anfragen →</Link><Link href={'/' + offer.primary} className="more">Zugehörige Leistung →</Link></div>
+        <div className="offer-actions"><Link className="button" href="#kontakt" aria-label={`Kontakt zu ${offer.name}`}>Beratung anfragen →</Link><Link href={'/' + offer.primary} className="more">Zugehörige Leistung →</Link></div>
         <Link className="offer-return" href="/beratungsangebote">← Weitere Angebote auswählen</Link>
       </article>
     </OfferShell>

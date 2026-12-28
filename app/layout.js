@@ -4,6 +4,7 @@ import localFont from 'next/font/local';
 import './globals.css';
 import { siteUrl, siteDescription, robotsMetadata, organization, website } from './seo';
 import JsonLd from './json-ld';
+import Contact from './contact';
 import { DesktopNav, MobileMenu } from './site-nav';
 import { Symbol } from './service-pictures';
 import { operator } from './legal-data';
@@ -35,6 +36,11 @@ export default function RootLayout({ children }) {
       <MobileMenu {...navData} />
     </div></header>
     <main id="main">{children}</main>
-    <footer><div className="wrap footer"><div><strong>CAMALEO</strong><p>MenschenMedienComputer</p></div><nav className="legal-nav" aria-label="Rechtliche Informationen"><a href="https://www.camaleo.de/">Bestehende Website und Kontakt</a><Link href="/impressum">Impressum</Link><Link href="/datenschutz">Datenschutz</Link></nav></div></footer>
+    <Contact />
+    <footer><div className="wrap footer">
+      <Link href="/" className="footer-logo"><Image src="/brand/camaleo-logo.webp" alt="CAMALEO – menschen medien computer, zur Startseite" width={550} height={146} unoptimized /></Link>
+      <p>CAMALEO – MenschenMedienComputer</p>
+      <nav className="legal-nav" aria-label="Rechtliche Informationen"><a href="https://www.camaleo.de/">Bestehende Website</a><Link href="/impressum">Impressum</Link><Link href="/datenschutz">Datenschutz</Link></nav>
+    </div></footer>
   </body></html>;
 }
