@@ -112,3 +112,33 @@ footer{background:#303943}
   .criteria-inputs{grid-template-columns:1fr;gap:8px}
   .criteria-join::before{display:none}
 }
+
+/* Technology diagrams use the neutral CAMALEO blue rather than manufacturer colours. */
+.workflow-technology{--workflow-accent:var(--brand-blue);--workflow-line:#b9d6ec}
+.diagram-branch{display:grid;justify-items:center;gap:0}
+.branch-root,.branch-hub{width:min(100%,560px);text-align:center}
+.branch-trunk{width:2px;height:20px;background:var(--workflow-line)}
+.branch-junction{width:calc(66.6667% + 10.6667px);height:28px;position:relative;border-bottom:2px solid var(--workflow-line)}
+.branch-junction::before{content:"";position:absolute;left:50%;top:0;width:2px;height:100%;background:var(--workflow-line)}
+.branch-leaves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;width:100%;padding-top:18px}
+.branch-leaf{position:relative}
+.branch-leaf::before{content:"";position:absolute;top:-20px;left:50%;height:19px;width:2px;background:var(--workflow-line)}
+/* Example scenarios: informational titles and clearly separated possible approaches. */
+.practice-examples{padding-block:clamp(28px,4vw,48px)}
+.practice-intro{font-size:.92rem;color:#425c67;line-height:1.55;margin:0 0 20px}
+.practice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.practice-single{grid-template-columns:minmax(0,760px)}
+.practice-card{display:flex;flex-direction:column;min-width:0;padding:clamp(16px,2.4vw,24px);background:#fff;border:1px solid #dfe5eb;border-radius:10px;overflow-wrap:break-word}
+.practice-card .practice-size{font-size:.84rem;font-weight:650;color:var(--brand-blue);margin:0 0 6px}
+.detail-hero~.practice-examples .practice-card h3{margin:0 0 10px}
+.practice-card p{color:#425c67;margin:0 0 16px;font-size:.95rem;line-height:1.6}
+.practice-approach{margin-top:auto;border-top:1px solid #dfe5eb;padding-top:12px}
+.practice-approach strong{font-size:.9rem;font-weight:650;color:var(--brand-ink)}
+.practice-approach p{margin:6px 0 0}
+@media(max-width:800px){
+.branch-junction{width:2px;height:20px;border-bottom:0;background:var(--workflow-line)}
+.branch-junction::before{display:none}
+.branch-leaves{grid-template-columns:1fr;padding-top:0;gap:8px}
+.branch-leaf::before{display:none}
+.practice-grid{grid-template-columns:1fr}
+}

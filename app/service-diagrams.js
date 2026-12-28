@@ -253,5 +253,139 @@ export const serviceDiagrams = {
       "Prüfen"
     ],
     "caption": "Beispielarchitektur: Datenzugriff und ausführbare Aktionen werden auf die Aufgabe begrenzt. Kritische Schritte benötigen eine vereinbarte Kontrolle."
+  },
+  "microsoft-365": {
+    "type": "branch",
+    "title": "Microsoft 365: Identitäten, Geräte und Zusammenarbeit",
+    "upstream": {
+      "title": "Mitarbeiter und Geräte",
+      "detail": "Büro, Homeoffice und mobile Arbeitsplätze"
+    },
+    "hub": {
+      "title": "Entra ID · Intune · Zugriff",
+      "detail": "Identitäten, Zugriffsbedingungen und Geräteverwaltung (nach Lizenz und Einrichtung)"
+    },
+    "branches": [
+      [
+        "Exchange Online",
+        "E-Mail und Kalender"
+      ],
+      [
+        "SharePoint & OneDrive",
+        "Gemeinsame und persönliche Dateiablagen"
+      ],
+      [
+        "Teams",
+        "Chat, Meetings und Zusammenarbeit"
+      ]
+    ],
+    "caption": "Vereinfachtes Lösungsschema: Benutzerzugriff und Geräteverwaltung werden mit den benötigten Microsoft-365-Diensten abgestimmt. Funktionsumfang und Schutzmaßnahmen hängen von Lizenz und Konfiguration ab."
+  },
+  "hornetsecurity": {
+    "type": "layers",
+    "title": "Hornetsecurity: ergänzende Schutzmaßnahmen für Microsoft 365",
+    "layers": [
+      [
+        "E-Mail-Sicherheit",
+        "Filterung verdächtiger Nachrichten und abgestimmter Absenderschutz"
+      ],
+      [
+        "Security Awareness",
+        "Schulungen und Übungsmails für Mitarbeiter"
+      ],
+      [
+        "Archivierung & Schutz",
+        "Aufbewahrung und Verschlüsselung nach Bedarf"
+      ],
+      [
+        "365 Total Backup",
+        "Zusätzliche Datensicherung und geprüfte Wiederherstellung"
+      ]
+    ],
+    "caption": "Die dargestellten Funktionen sind mögliche Bausteine, keine pauschale Paketbeschreibung. Welche Dienste benötigt und abgedeckt werden, prüfen wir je nach Lizenz und Konfiguration."
+  },
+  "placetel": {
+    "type": "connection",
+    "title": "Placetel: Rufnummern und Arbeitsplätze verbinden",
+    "groups": [
+      {
+        "title": "Öffentliches Telefonnetz",
+        "items": [
+          "Geschäftsrufnummern",
+          "Eingehende und ausgehende Anrufe"
+        ]
+      },
+      {
+        "title": "Placetel Cloud-Telefonie",
+        "items": [
+          "Rufgruppen und Zeitregeln",
+          "Weiterleitungen und Warteschlangen"
+        ]
+      },
+      {
+        "title": "Arbeitsplätze",
+        "items": [
+          "Tischtelefon oder geeignete App",
+          "Mobil und Homeoffice",
+          "Teams-Anbindung nach Konzept"
+        ]
+      }
+    ],
+    "links": [
+      "Telefonie",
+      "Vermittlung"
+    ],
+    "caption": "Beispiel für die Anrufvermittlung. Endgeräte, Rufnummernmitnahme, Netzqualität und benötigte Integrationen werden bei der Planung geprüft."
+  },
+  "ninjaone": {
+    "type": "cycle",
+    "title": "NinjaOne: Geräte verwalten und Maßnahmen nachvollziehen",
+    "nodes": [
+      [
+        "Geräte erfassen",
+        "Betreute Endgeräte und Zustand"
+      ],
+      [
+        "Meldungen prüfen",
+        "Relevante Ereignisse priorisieren"
+      ],
+      [
+        "Maßnahmen umsetzen",
+        "Patches, Fernwartung oder Automatisierung"
+      ],
+      [
+        "Ergebnisse prüfen",
+        "Änderungen und offene Aufgaben dokumentieren"
+      ]
+    ],
+    "center": "Zentrale IT-Betreuung",
+    "caption": "Vereinfachtes RMM-Betriebsmodell. Automatisierte Maßnahmen, Fernzugriffe und Reaktionszeiten richten sich nach den vereinbarten Richtlinien und Leistungen."
+  },
+  "unifi": {
+    "type": "branch",
+    "title": "UniFi: vom Internetzugang zu getrennten Netzbereichen",
+    "upstream": {
+      "title": "Internetanschluss",
+      "detail": "Optional: zweite Leitung bei geeigneter Konfiguration"
+    },
+    "hub": {
+      "title": "UniFi Gateway · Switches · Access-Points",
+      "detail": "Firewall, Routing, Netzwerkverteilung, WLAN und ggf. PoE"
+    },
+    "branches": [
+      [
+        "Büronetz",
+        "Arbeitsplätze und freigegebene Dienste"
+      ],
+      [
+        "Gastnetz",
+        "Getrennte Zugänge für Besucher"
+      ],
+      [
+        "Geräte- und IoT-Netz",
+        "Drucker, Kameras oder weitere Geräte nach Bedarf"
+      ]
+    ],
+    "caption": "Logisches Architekturbeispiel, keine konkrete Geräteempfehlung. VLANs, Firewall-Regeln und WLAN-Abdeckung werden entsprechend dem Standort geplant und überprüft."
   }
 };

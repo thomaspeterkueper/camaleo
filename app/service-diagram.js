@@ -45,13 +45,25 @@ function CriteriaDiagram({ diagram }) {
   </div>;
 }
 
-const layouts = { connection: ConnectionDiagram, layers: LayerDiagram, cycle: CycleDiagram, criteria: CriteriaDiagram };
+function BranchDiagram({ diagram }) {
+  return <div className="diagram-branch">
+    <div className="diagram-node branch-root"><h3>{diagram.upstream.title}</h3><p>{diagram.upstream.detail}</p></div>
+    <div className="branch-trunk" aria-hidden="true" />
+    <div className="diagram-node diagram-core branch-hub"><h3>{diagram.hub.title}</h3><p>{diagram.hub.detail}</p></div>
+    <div className="branch-junction" aria-hidden="true" />
+    <div className="branch-leaves">{diagram.branches.map(([title, detail]) =>
+      <div className="diagram-node branch-leaf" key={title}><h3>{title}</h3><p>{detail}</p></div>
+    )}</div>
+  </div>;
+}
 
-export default function ServiceDiagram({ area }) {
-  const diagram = serviceDiagrams[area.slug];
+const layouts = { branch: BranchDiagram, connection: ConnectionDiagram, layers: LayerDiagram, cycle: CycleDiagram, criteria: CriteriaDiagram };
+
+export default function ServiceDiagram({ entry }) {
+  const diagram = serviceDiagrams[entry.slug];
   if (!diagram) return null;
   const Layout = layouts[diagram.type];
-  return <section className={`wrap section service-diagram workflow-${area.claim}`} aria-labelledby="diagram-title">
+  return <section className={`wrap section service-diagram workflow-${entry.claim ?? 'technology'}`} aria-labelledby="diagram-title">
     <h2 id="diagram-title">{diagram.title}</h2>
     <figure className="diagram-figure">
       <Layout diagram={diagram} />
