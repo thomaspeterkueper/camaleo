@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { services } from '../services';
 import { areas } from '../areas';
+import ServiceWorkflow from '../service-workflow';
 
 const entries = [...areas, ...services];
 export const dynamicParams = false;
@@ -19,6 +20,7 @@ export default async function ServicePage({params}) {
   const related = area ? services.filter(p => area.products.includes(p.slug)) : areas.filter(a => a.products.includes(s.slug));
   return <>
     <section className="hero detail-hero"><div className="wrap"><Link className="back" href={area ? '/#leistungen' : '/#technologien'}>← {area ? 'Alle Leistungen' : 'Alle Technologien'}</Link><p className="eyebrow">{area ? 'Leistungsbereich' : 'Technologie'}</p><h1>{s.name}</h1><h2>{s.headline}</h2><p className="lead">{s.intro}</p><Link className="button" href="/#kontakt">Beratung anfragen →</Link></div></section>
+    {area && <ServiceWorkflow area={area} />}
     <section className="wrap section"><h2>{area ? 'Unsere Schwerpunkte' : 'Unsere Beratungsthemen'}</h2><div className="topics">{s.topics.map(topic => {
       const [title, description] = typeof topic === 'string' ? [topic, null] : topic;
       return <article key={title}><h3>{title}</h3>{description && <p>{description}</p>}</article>;
