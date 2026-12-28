@@ -2,13 +2,16 @@
 
 - [ ] Unternehmensdaten und Ansprechpartner aus Bestand bestätigen.
 - [x] Rechtsseiten /impressum und /datenschutz als Entwurf erstellen und von jeder Seite verlinken.
-- [ ] P0: Inhaber bestätigt Anschrift, Telefon, E-Mail, USt-ID, Rechtsform/Registerpflicht und Erklärung nach VSBG; ggf. § 18 Abs. 2 MStV für künftige redaktionelle Inhalte prüfen.
+- [x] Telefon +49 69 96244850 und E-Mail info@camaleo.de vom Inhaber bestätigt (28.12.2026).
+- [ ] P0: Inhaber bestätigt Anschrift, USt-ID, Rechtsform/Registerpflicht und Erklärung nach VSBG; ggf. § 18 Abs. 2 MStV für künftige redaktionelle Inhalte prüfen.
 - [ ] P0: Datenschutz nach Art. 13 DSGVO anhand tatsächlicher Verarbeitung finalisieren: Vercel Pro-Vertragsgrundlage/AVV (Art. 28), Unterauftragsverarbeiter, Drittlandtransfer, tatsächliche Speicherfristen, E-Mail-Dienstleister, ggf. DSB, Cookies/Endgerätezugriffe nach § 25 TDDDG und Deployment Protection prüfen. Keine pauschale Übernahme von Enterprise-DPA oder Runtime-Log-Fristen.
 - [ ] P0: Rechtstexte und technische Konfiguration fachlich freigeben, erst dann legalReviewed auf true setzen. Freigabestatus wird nur intern geführt; Rechtsseiten in der geschützten Vorschau zeigen keine Entwurfsmarkierungen. Noindex ist kein Zugriffsschutz. Bis dahin nur geschützte Vorschau; keine öffentliche Freigabe.
 - [ ] Tatsächliche Leistungen und Partnerstatus zu Microsoft, Hornetsecurity, Placetel, NinjaOne und Ubiquiti bestätigen. Keine Herstellerlogos ohne Freigabe.
 - [ ] Installations- und Lockfile-Erstellung, Dependency-Audit, Build, responsive und Tastaturtests, Linkcheck.
 - [ ] Vercel-Preview zunächst geschützt; keine Produktionsdomain zuordnen.
-- [ ] Kontaktpfad auf bestätigte Kontaktadresse umstellen, Links zur alten Website ersetzen; kein Formular ohne Datenschutzkonzept.
+- [x] Kontaktpfad auf bestätigte Telefonnummer und E-Mail umgestellt (Kontaktbereich auf jeder Seite, Menü).
+- [ ] Vor dem Livegang Link „Bestehende Website“ im Fuß entfernen; kein Formular ohne Datenschutzkonzept.
+- [ ] Abschnitt „Ihr Ansprechpartner“ auf der Startseite: Foto und Stichworte vom Inhaber stehen noch aus.
 - [x] SEO/GEO: individuelle Metadaten, Canonical-Logik, JSON-LD, Sitemap, robots.txt, experimentelles llms.txt, FAQ und Wissen & Praxis vorbereitet.
 - [ ] P0: Indexierung nur nach Rechtsfreigabe und expliziter Domainumstellung (legalReviewed=true, CAMALEO_PUBLIC_INDEXING=true, VERCEL_ENV=production). Vorschau bleibt gesperrt.
 - [ ] Kanonische Domain www.camaleo.de, alte URLs/Weiterleitungen, Unternehmensangaben und regionales Tätigkeitsgebiet bestätigen; Live-URLs prüfen.
