@@ -1,6 +1,8 @@
 export const areas = [
   {
     "slug": "cloud-modern-workplace",
+    "homeQuestion": "Können alle von überall arbeiten, ohne dass Firmendaten ungeschützt sind?",
+    "homeText": "Mails, Dateien, Termine und Videokonferenzen an einem Ort. Zugriff erhält nur, wer ihn haben soll.",
     "name": "Arbeiten von überall",
     "headline": "Können Ihre Mitarbeiter im Homeoffice, unterwegs und im Büro gleich arbeiten, ohne dass Firmendaten ungeschützt auf privaten Geräten landen?",
     "intro": "Mails, Dateien, Termine und Videokonferenzen an einem Ort, auf geeigneten Geräten. Wir richten den Zugriff so ein, dass nur Berechtigte an Ihre Daten gelangen. Bei entsprechend verwalteten Geräten können wir aus der Ferne Firmendaten löschen und unterstützte Geräte sperren (zentrale Geräteverwaltung, MDM).",
@@ -32,6 +34,8 @@ export const areas = [
   },
   {
     "slug": "datensicherung",
+    "homeQuestion": "Was passiert, wenn morgen Ihre Daten weg sind?",
+    "homeText": "Wir planen getrennte Sicherungen und testen die Wiederherstellung. Ein Backup, das nie getestet wurde, ist nur eine Hoffnung.",
     "name": "Datensicherung: Backup und Wiederherstellung",
     "claim": "computer",
     "chip": "Hornetsecurity 365 Total Backup",
@@ -78,6 +82,8 @@ export const areas = [
   },
   {
     "slug": "it-sicherheit",
+    "homeQuestion": "Fällt bei Ihnen jemand auf die falsche Chef-Mail herein?",
+    "homeText": "Wir filtern verdächtige Nachrichten und üben mit Ihrem Team, Fälschungen zu erkennen.",
     "name": "Schutz vor Betrug und Erpressung",
     "headline": "Wie verhindern Sie, dass ein Mitarbeiter auf die gefälschte Rechnung oder die falsche Chef-Mail hereinfällt?",
     "intro": "Viele Angriffe beginnen mit täuschend echten E-Mails (Phishing). Wir filtern verdächtige Nachrichten, reduzieren das Risiko gefälschter Absender und schulen Ihr Team mit realistischen Übungsmails (Security Awareness). Technik allein reicht nicht: Gut vorbereitete Mitarbeiter sind eine wichtige zusätzliche Schutzmaßnahme.",
@@ -116,6 +122,8 @@ export const areas = [
   },
   {
     "slug": "it-infrastruktur",
+    "homeQuestion": "Was kostet Sie ein Tag ohne Internet, WLAN oder Server?",
+    "homeText": "Wir planen Ihr Netzwerk so, dass ein einzelner Defekt möglichst wenig Auswirkungen hat.",
     "name": "Ausfallsicherheit und Netzwerk",
     "headline": "Was kostet Sie ein Tag, an dem Internet, WLAN oder Server nicht laufen?",
     "intro": "Wir planen Ihr Netzwerk so, dass einzelne Defekte möglichst wenig Auswirkungen haben. Eine zweite Internetleitung kann zum Beispiel automatisch einspringen (Redundanz). Dazu gehören bedarfsgerecht geplante WLAN-Funkabdeckung, getrennte Netze für Gäste und Geräte wie Drucker oder Kameras, sichere Verbindungen zwischen Standorten und passende Server.",
@@ -155,6 +163,8 @@ export const areas = [
   },
   {
     "slug": "it-betreuung",
+    "homeQuestion": "Möchten Sie von Problemen erfahren, bevor Ihre Mitarbeiter sie merken?",
+    "homeText": "Wir überwachen vereinbarte Computer und Server, spielen Sicherheitsupdates ein und helfen Ihren Mitarbeitern weiter.",
     "name": "IT, die einfach läuft",
     "headline": "Möchten Sie von Problemen erfahren, bevor Ihre Mitarbeiter sie merken?",
     "intro": "Wir überwachen vereinbarte Computer und Server, spielen Sicherheitsupdates in abgestimmten Wartungsfenstern ein und kümmern uns um Anfragen Ihrer Mitarbeiter im vereinbarten Betreuungsumfang. Sie erhalten einen Überblick über Geräte und Software sowie eine nachvollziehbare Dokumentation.",
@@ -186,6 +196,8 @@ export const areas = [
   },
   {
     "slug": "kommunikation",
+    "homeQuestion": "Erreichen Kunden Sie auch im Homeoffice und unterwegs?",
+    "homeText": "Eine Telefonanlage aus der Cloud leitet Anrufe dorthin, wo Sie gerade arbeiten.",
     "name": "Telefon und Erreichbarkeit",
     "headline": "Erreichen Kunden Sie, egal ob Sie im Büro, im Homeoffice oder unterwegs sind?",
     "intro": "Eine moderne Telefonanlage aus der Cloud kann die Anlage im Keller ersetzen: Bei erfolgreicher Rufnummernmitnahme bleibt Ihre Nummer erhalten, Anrufe landen dort, wo Sie arbeiten, und neue Mitarbeiter oder Standorte lassen sich anbinden. Auf Wunsch telefonieren Sie mit passender Lizenz direkt aus Teams. Wir planen Endgeräte, Rufnummernmitnahme und eine Umstellung mit möglichst geringen Betriebsunterbrechungen.",
@@ -218,6 +230,8 @@ export const areas = [
   },
   {
     "slug": "it-consulting",
+    "homeQuestion": "Welche IT-Entscheidung ist die richtige, und was kostet sie wirklich?",
+    "homeText": "Wir vergleichen Angebote und Lizenzen herstellerübergreifend und sagen auch, was Sie nicht brauchen.",
     "name": "Unabhängige Beratung",
     "headline": "Welche IT-Entscheidung ist für Ihr Unternehmen die richtige, und was kostet sie wirklich?",
     "intro": "Wir übersetzen zwischen Technik und Geschäft: Was brauchen Sie, was nicht, was ist es wert? Wir bewerten Angebote und Lizenzen herstellerübergreifend, planen Umstellungen mit Zeit- und Kostenrahmen und begleiten Sie bis zum Betrieb.",
@@ -247,6 +261,8 @@ export const areas = [
   },
   {
     "slug": "websites-software",
+    "homeQuestion": "Wie präsentieren Sie sich, und wo sparen Sie Zeit?",
+    "homeText": "Unternehmenswebsites, eigene Anwendungen und Schnittstellen, die zu Ihrem Alltag passen.",
     "name": "Website und individuelle Software",
     "headline": "Wie präsentieren Sie sich, und wie sparen Sie Zeit bei wiederkehrenden Abläufen?",
     "intro": "Von der Unternehmenswebsite bis zur maßgeschneiderten Anwendung oder Schnittstelle zwischen Ihren Programmen: Wir entwickeln, was zu Ihrem Alltag passt, statt Ihren Alltag an eine Standardsoftware anzupassen.",
@@ -276,6 +292,8 @@ export const areas = [
   },
   {
     "slug": "ki-automatisierung",
+    "homeQuestion": "Wo kann KI Ihnen wirklich Arbeit abnehmen?",
+    "homeText": "Wir finden sinnvolle Aufgaben, entwickeln passende Lösungen und planen, wie Sie die Kontrolle behalten.",
     "name": "KI-Beratung, AI Engineering & Automatisierung",
     "headline": "Wie wird künstliche Intelligenz zu einem verlässlichen Werkzeug für Ihr Unternehmen?",
     "intro": "Künstliche Intelligenz ist mehr als ein Chatbot. CAMALEO verbindet strategische KI-Beratung mit technischer Umsetzung: Wir identifizieren sinnvolle Anwendungsfälle, vergleichen geeignete Modelle und Plattformen und entwickeln bei Bedarf individuelle Assistenten und Automatisierungen. Datenschutz, Informationssicherheit, Kosten und überprüfbare Ergebnisse gehören von Anfang an zur Planung.",

@@ -2,7 +2,7 @@
 
 Grundlage: Thomas' Entwurf „Leistungskarten in der Sprache der Entscheider“.
 
-Startseite: Entscheider-Frage, Szenario, Nutzen, optionaler Technologie-Chip. Leistungsseiten: konkrete Lösungen und Kundennutzen. Technologieseiten: Fachbegriffe und technische Details plus Absatz „Was bedeutet das für Ihr Unternehmen?“. Sie-Anrede, keine unbelegbaren Garantien. Fachbegriffe erst nach einer verständlichen Erklärung. Quellen und tatsächlichen Leistungsumfang vor Veröffentlichung prüfen.
+Startseite: kurze Entscheider-Frage und höchstens zwei Sätze (`homeQuestion`, `homeText` in app/areas.js), optionaler Technologie-Chip; die ausführliche Fassung steht auf der Leistungsseite. Leistungsseiten: konkrete Lösungen und Kundennutzen. Technologieseiten: Fachbegriffe und technische Details plus Absatz „Was bedeutet das für Ihr Unternehmen?“. Sie-Anrede, keine unbelegbaren Garantien. Fachbegriffe erst nach einer verständlichen Erklärung. Quellen und tatsächlichen Leistungsumfang vor Veröffentlichung prüfen.
 
 ## Übersetzungstabelle
 
@@ -22,7 +22,7 @@ Startseite: Entscheider-Frage, Szenario, Nutzen, optionaler Technologie-Chip. Le
 | SPF / DKIM / DMARC | Verfahren, die das Risiko gefälschter Nachrichten im eigenen Domainnamen reduzieren |
 
 ## Claim-Farben
-Weißer Kartengrund, dezenter oberer Farbbalken; Orange = Menschen (3, 5, 7), Rot = Medien (1, 6, 8), Blau = Computer (2, 4, 9). Desktop 3×3, Tablet 2 Spalten, Mobil 1 Spalte. Keine Hersteller-Farbzuordnung. Farben sind nicht die einzige Informationsquelle.
+Startseite: Leistungen unter den drei Begriffen des Claims gruppiert, je drei pro Begriff; Orange = Menschen (3, 5, 7), Rot = Medien (1, 6, 8), Blau = Computer (2, 4, 9). Desktop drei Spalten, darunter untereinander. Keine Hersteller-Farbzuordnung. Farben sind nicht die einzige Informationsquelle.
 
 ## Quellen und Freigabe
 - Microsoft Learn: https://learn.microsoft.com/de-de/microsoft-365/backup/backup-overview
