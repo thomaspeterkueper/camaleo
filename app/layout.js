@@ -38,8 +38,10 @@ export default function RootLayout({ children }) {
     <main id="main">{children}</main>
     <Contact />
     <footer><div className="wrap footer">
-      <Link href="/" className="footer-logo"><Image src="/brand/camaleo-logo.webp" alt="CAMALEO – menschen medien computer, zur Startseite" width={550} height={146} unoptimized /></Link>
-      <p>CAMALEO – MenschenMedienComputer</p>
+      <Link href="/" className="footer-mark" aria-label="CAMALEO – menschen medien computer, zur Startseite">
+        <span className="footer-name">CAMALEO</span>
+        <span className="footer-claim"><span>menschen</span> <span>medien</span> <span>computer</span></span>
+      </Link>
       <nav className="legal-nav" aria-label="Rechtliche Informationen"><a href="https://www.camaleo.de/">Bestehende Website</a><Link href="/impressum">Impressum</Link><Link href="/datenschutz">Datenschutz</Link></nav>
     </div></footer>
   </body></html>;
