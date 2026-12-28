@@ -5,9 +5,22 @@ export const areas = [
     "headline": "Können Ihre Mitarbeiter im Homeoffice, unterwegs und im Büro gleich arbeiten, ohne dass Firmendaten ungeschützt auf privaten Geräten landen?",
     "intro": "Mails, Dateien, Termine und Videokonferenzen an einem Ort, auf geeigneten Geräten. Wir richten den Zugriff so ein, dass nur Berechtigte an Ihre Daten gelangen. Bei entsprechend verwalteten Geräten können wir aus der Ferne Firmendaten löschen und unterstützte Geräte sperren (zentrale Geräteverwaltung, MDM).",
     "topics": [
-      "Cloud-Architektur und Migration",
-      "Microsoft 365 und Zusammenarbeit",
-      "Identitäten und Geräteverwaltung"
+      [
+        "Arbeiten mit gemeinsamen Dateien und Informationen",
+        "Wir klären, welche Informationen gemeinsam bearbeitet werden sollen, strukturieren Ablagen und stimmen Zugriffsrechte ab. So kann Ihr Team mit einer gemeinsamen Dokumentenbasis arbeiten."
+      ],
+      [
+        "Zugriff und Geräte absichern",
+        "Wir prüfen, welche Firmengeräte und privaten Geräte Zugriff benötigen. Danach stimmen wir Anmeldung, Geräteverwaltung und Schutz der Unternehmensdaten auf die Arbeitsweise und vorhandenen Lizenzen ab."
+      ],
+      [
+        "Umzug in die Cloud vorbereiten",
+        "Wir erfassen vorhandene Postfächer, Dokumente, Benutzer und Anwendungen. Daraus entsteht ein Umstellungsplan mit Test, Zuständigkeiten und einer Abstimmung für den laufenden Betrieb."
+      ],
+      [
+        "Zusammenarbeit im Alltag",
+        "Wir unterstützen Sie dabei, E-Mail, Kalender, Besprechungen und gemeinsame Ablagen sinnvoll zu organisieren. Berechtigungen und Verantwortlichkeiten werden nachvollziehbar dokumentiert."
+      ]
     ],
     "products": [
       "microsoft-365"
@@ -107,12 +120,30 @@ export const areas = [
     "headline": "Was kostet Sie ein Tag, an dem Internet, WLAN oder Server nicht laufen?",
     "intro": "Wir planen Ihr Netzwerk so, dass einzelne Defekte möglichst wenig Auswirkungen haben. Eine zweite Internetleitung kann zum Beispiel automatisch einspringen (Redundanz). Dazu gehören bedarfsgerecht geplante WLAN-Funkabdeckung, getrennte Netze für Gäste und Geräte wie Drucker oder Kameras, sichere Verbindungen zwischen Standorten und passende Server.",
     "topics": [
-      "UniFi-Netzwerkplanung und WLAN-Ausleuchtung",
-      "Managed Switching, PoE und strukturierte Netzwerke",
-      "VLAN-Segmentierung, Gast- und IoT-Netze",
-      "Firewall, VPN und Standortvernetzung",
-      "Ausfallsicherheit und Dual-WAN",
-      "Server und Virtualisierung"
+      [
+        "WLAN für Ihre tatsächlichen Arbeitsplätze",
+        "Wir betrachten Grundriss, Gerätezahl und Nutzungsanforderungen, bevor wir Access-Points und ihre Positionen planen. Die Funkabdeckung wird im Rahmen der vereinbarten Abnahme überprüft."
+      ],
+      [
+        "Netzwerk und Stromversorgung der Geräte",
+        "Wir dimensionieren Switches, Anschlüsse und Leitungen passend zu den angeschlossenen Geräten und prüfen, wo eine Stromversorgung über das Netzwerkkabel (PoE) sinnvoll ist."
+      ],
+      [
+        "Gäste und Firmengeräte trennen",
+        "Wir planen getrennte Netzbereiche für Mitarbeiter, Gäste, Drucker, Kameras und andere Geräte. Zugriffe zwischen diesen Bereichen werden entsprechend dem betrieblichen Bedarf geregelt."
+      ],
+      [
+        "Sichere Verbindung zwischen Standorten",
+        "Wir stimmen Firewall-Regeln und verschlüsselte Verbindungen (VPN) auf die benötigten Dienste ab. Dabei betrachten wir sowohl den Zugriff aus der Ferne als auch die Verbindung mehrerer Standorte."
+      ],
+      [
+        "Bei einem Ausfall handlungsfähig bleiben",
+        "Wir identifizieren zentrale Abhängigkeiten und prüfen, welche Redundanzen sinnvoll sind, etwa eine zweite Internetleitung. Den Nutzen bewerten wir im Verhältnis zur möglichen Unterbrechung und zu den Kosten."
+      ],
+      [
+        "Server und bestehende Infrastruktur",
+        "Wir erfassen vorhandene Server, Anwendungen und Abhängigkeiten und prüfen, welche Systeme vor Ort bleiben und welche gegebenenfalls anders betrieben werden können."
+      ]
     ],
     "products": [
       "unifi"
@@ -128,9 +159,22 @@ export const areas = [
     "headline": "Möchten Sie von Problemen erfahren, bevor Ihre Mitarbeiter sie merken?",
     "intro": "Wir überwachen vereinbarte Computer und Server, spielen Sicherheitsupdates in abgestimmten Wartungsfenstern ein und kümmern uns um Anfragen Ihrer Mitarbeiter im vereinbarten Betreuungsumfang. Sie erhalten einen Überblick über Geräte und Software sowie eine nachvollziehbare Dokumentation.",
     "topics": [
-      "Monitoring und Fernwartung",
-      "Patch- und Softwaremanagement",
-      "Inventarisierung und Betriebsdokumentation"
+      [
+        "Probleme erkennen und einordnen",
+        "Wir vereinbaren, welche Systeme überwacht werden sollen, welche Ereignisse relevant sind und wer bei einer Meldung reagiert. Ziel ist eine nachvollziehbare Priorisierung statt einer Flut von Warnungen."
+      ],
+      [
+        "Aktualisierungen planbar durchführen",
+        "Wir stimmen Sicherheitsupdates und Softwarepflege auf Ihre Geräte, Anwendungen und Wartungsfenster ab. Bei kritischen Systemen berücksichtigen wir notwendige Tests und Wiederanlaufmöglichkeiten."
+      ],
+      [
+        "Unterstützung für Ihre Mitarbeiter",
+        "Wir klären, über welche Wege Hilfsanfragen gestellt und bearbeitet werden und welche Leistungen vertraglich abgedeckt sind. Fernzugriffe werden mit passenden Zugriffskontrollen organisiert."
+      ],
+      [
+        "Überblick und Dokumentation",
+        "Wir führen die vereinbarten Geräte- und Softwareinformationen zusammen und halten wichtige Änderungen fest. Das schafft eine Grundlage für Wartung, Ersatzbeschaffung und die weitere Planung."
+      ]
     ],
     "products": [
       "ninjaone"
@@ -146,9 +190,22 @@ export const areas = [
     "headline": "Erreichen Kunden Sie, egal ob Sie im Büro, im Homeoffice oder unterwegs sind?",
     "intro": "Eine moderne Telefonanlage aus der Cloud kann die Anlage im Keller ersetzen: Bei erfolgreicher Rufnummernmitnahme bleibt Ihre Nummer erhalten, Anrufe landen dort, wo Sie arbeiten, und neue Mitarbeiter oder Standorte lassen sich anbinden. Auf Wunsch telefonieren Sie mit passender Lizenz direkt aus Teams. Wir planen Endgeräte, Rufnummernmitnahme und eine Umstellung mit möglichst geringen Betriebsunterbrechungen.",
     "topics": [
-      "Cloud-Telefonie und Rufnummern",
-      "Teams-Integration",
-      "Migration und Endgeräte"
+      [
+        "Erreichbarkeit nach Ihrem Arbeitsablauf",
+        "Wir erfassen Rufnummern, Teams, Öffnungszeiten und Zuständigkeiten. Daraus ergeben sich Rufgruppen, Weiterleitungen und weitere Regeln, die zu Ihrem Unternehmen passen."
+      ],
+      [
+        "Telefonieren im Büro und unterwegs",
+        "Wir prüfen passende Tischtelefone, Headsets, mobile Anwendungen oder eine Teams-Anbindung und berücksichtigen Lizenzbedarf, Netzqualität und Bedienbarkeit."
+      ],
+      [
+        "Rufnummern und Umstellung vorbereiten",
+        "Wir klären die Voraussetzungen für die Portierung vorhandener Nummern, planen Tests und stimmen die Umstellung mit Ihnen ab. Vorab lässt sich festlegen, wie Sie bei Störungen erreichbar bleiben sollen."
+      ],
+      [
+        "Telefonanlage im Betrieb",
+        "Wir stimmen Administration, Änderungen an Rufgruppen und die Betreuung der vereinbarten Telefoniefunktionen ab. Neue Standorte und Mitarbeiter lassen sich dann gezielt einplanen."
+      ]
     ],
     "products": [
       "placetel",
@@ -165,9 +222,22 @@ export const areas = [
     "headline": "Welche IT-Entscheidung ist für Ihr Unternehmen die richtige, und was kostet sie wirklich?",
     "intro": "Wir übersetzen zwischen Technik und Geschäft: Was brauchen Sie, was nicht, was ist es wert? Wir bewerten Angebote und Lizenzen herstellerübergreifend, planen Umstellungen mit Zeit- und Kostenrahmen und begleiten Sie bis zum Betrieb.",
     "topics": [
-      "IT-Strategie und Architektur",
-      "Bestandsaufnahme und Projektplanung",
-      "Migration und Digitalisierung"
+      [
+        "Wissen, wo Sie heute stehen",
+        "Wir erfassen bestehende Systeme, Verträge, Lizenzen, Abhängigkeiten und Schwachstellen. Daraus lassen sich konkrete Handlungsfelder ableiten, statt einzelne Produkte ohne Zusammenhang auszutauschen."
+      ],
+      [
+        "Alternativen und Folgekosten vergleichen",
+        "Wir bewerten passende Lösungswege anhand Ihrer Anforderungen. Neben Anschaffung und Lizenzen betrachten wir auch Migration, laufenden Betrieb, Wartung und Abhängigkeiten von Anbietern."
+      ],
+      [
+        "Aus Entscheidungen wird ein Plan",
+        "Wir strukturieren Vorhaben in nachvollziehbare Schritte mit Prioritäten, Voraussetzungen, Kostenrahmen und Verantwortlichkeiten. Offene Risiken und Annahmen bleiben dabei sichtbar."
+      ],
+      [
+        "Umsetzung und Übergabe begleiten",
+        "Wir stimmen Tests, Dokumentation und Übergabe in den laufenden Betrieb ab. Auf diese Weise können Sie nachvollziehen, welche Entscheidungen getroffen wurden und was noch zu erledigen ist."
+      ]
     ],
     "products": [],
     "claim": "people",
@@ -181,9 +251,22 @@ export const areas = [
     "headline": "Wie präsentieren Sie sich, und wie sparen Sie Zeit bei wiederkehrenden Abläufen?",
     "intro": "Von der Unternehmenswebsite bis zur maßgeschneiderten Anwendung oder Schnittstelle zwischen Ihren Programmen: Wir entwickeln, was zu Ihrem Alltag passt, statt Ihren Alltag an eine Standardsoftware anzupassen.",
     "topics": [
-      "Unternehmenswebsites und Relaunch",
-      "Individuelle Webanwendungen",
-      "Schnittstellen und Integration"
+      [
+        "Eine Website, die Ihr Angebot verständlich macht",
+        "Wir klären Zielgruppen, Inhalte und gewünschte Kontaktwege. Daraus entwickeln wir eine Struktur, in der Besucher die passenden Informationen auf Desktop und Mobilgeräten finden."
+      ],
+      [
+        "Individuelle Anwendungen für Ihren Arbeitsalltag",
+        "Wir untersuchen wiederkehrende Aufgaben und entwickeln daraus einen passenden Funktionsumfang. Ein erster nutzbarer Stand kann helfen, Anforderungen vor der weiteren Entwicklung zu überprüfen."
+      ],
+      [
+        "Vorhandene Programme verbinden",
+        "Wir prüfen, welche Daten zwischen Ihren Systemen ausgetauscht werden sollen. Dabei betrachten wir Schnittstellen, Berechtigungen, Datenqualität und den Umgang mit Fehlern."
+      ],
+      [
+        "Betrieb und Weiterentwicklung einplanen",
+        "Wir stimmen Hosting, Änderungen, Wartung und Dokumentation im Projekt ab. Datenschutzanforderungen und notwendige Freigaben werden vor einer Veröffentlichung berücksichtigt."
+      ]
     ],
     "products": [],
     "claim": "media",
@@ -193,18 +276,47 @@ export const areas = [
   },
   {
     "slug": "ki-automatisierung",
-    "name": "Künstliche Intelligenz sinnvoll nutzen",
-    "headline": "Wo bringt KI Ihnen heute wirklich etwas, und wo gefährdet sie vertrauliche Daten?",
-    "intro": "Wir prüfen mit Ihnen, welche Aufgaben sich sinnvoll automatisieren lassen, klären vorab, welche Daten die künstliche Intelligenz (KI) sehen darf (Datenschutz und Berechtigungen), und führen sie mit klaren Zuständigkeiten ein.",
+    "name": "KI-Beratung, AI Engineering & Automatisierung",
+    "headline": "Wie wird künstliche Intelligenz zu einem verlässlichen Werkzeug für Ihr Unternehmen?",
+    "intro": "Künstliche Intelligenz ist mehr als ein Chatbot. CAMALEO verbindet strategische KI-Beratung mit technischer Umsetzung: Wir identifizieren sinnvolle Anwendungsfälle, vergleichen geeignete Modelle und Plattformen und entwickeln bei Bedarf individuelle Assistenten und Automatisierungen. Datenschutz, Informationssicherheit, Kosten und überprüfbare Ergebnisse gehören von Anfang an zur Planung.",
     "topics": [
-      "KI-Beratung und Integration",
-      "Prozessautomatisierung",
-      "Individuelle Assistenten und Agenten"
+      [
+        "KI-Strategie und Potenzialanalyse",
+        "Wir untersuchen Ihre Arbeitsabläufe, identifizieren geeignete Anwendungsfälle und priorisieren diese nach Nutzen, Aufwand und Risiko. Das Ergebnis kann eine Roadmap mit konkreten Pilotprojekten und Entscheidungskriterien sein."
+      ],
+      [
+        "Modelle, Werkzeuge und Betriebsformen vergleichen",
+        "Wir prüfen, ob beispielsweise Microsoft Copilot, ChatGPT, andere KI-Plattformen oder lokal betriebene Modelle zu Ihrem Bedarf passen. Datenverarbeitung, Qualität, Integrationsmöglichkeiten, Rechenbedarf und laufende Kosten fließen in die Auswahl ein."
+      ],
+      [
+        "KI mit Unternehmenswissen verbinden",
+        "Wir planen Assistenten, die auf freigegebenes Unternehmenswissen zugreifen, etwa Dokumentationen, Handbücher oder interne Wissensbanken. Mithilfe einer gezielten Dokumentensuche (RAG) können Antworten auf passende Quellen gestützt werden. Zugriffsrechte und Quellenprüfung bleiben entscheidend."
+      ],
+      [
+        "Individuelle Assistenten und KI-Agenten",
+        "Im AI Engineering entwickeln wir bedarfsgerechte Prototypen und Integrationen, beispielsweise zur internen Recherche, zur Vorbereitung von Dokumenten oder zur Bearbeitung wiederkehrender Aufgaben. Für Aktionen mit Auswirkungen auf Daten oder Geschäftsprozesse legen wir Freigabeschritte und Grenzen fest."
+      ],
+      [
+        "Geschäftsprozesse und Softwareentwicklung unterstützen",
+        "Wir prüfen, welche Arbeitsschritte sich durch klassische Automatisierung, KI oder eine Kombination sinnvoll vereinfachen lassen. Auch KI-gestützte Softwareentwicklung, Tests und technische Dokumentation können Teil eines abgestimmten Vorhabens sein."
+      ],
+      [
+        "Datenschutz, Sicherheit und KI-Governance",
+        "Wir erfassen Datenflüsse, Berechtigungen, beteiligte Anbieter und Verantwortlichkeiten. Gemeinsam planen wir Schutzmaßnahmen, nachvollziehbare Freigaben, Protokollierung und den Umgang mit fehlerhaften oder manipulierten Eingaben. Rechtliche Bewertungen erfolgen bei Bedarf mit entsprechend qualifizierten Fachleuten."
+      ],
+      [
+        "Qualität prüfen und Ergebnisse messbar machen",
+        "Wir definieren Testfälle und Bewertungskriterien, beispielsweise Antwortqualität, Fehlerfolgen, Zeitersparnis und Kosten. Ergebnisse, bekannte Grenzen und Änderungen werden dokumentiert. Eine solche interne Prüfung ersetzt keine formale Zertifizierung."
+      ],
+      [
+        "Einführung, Schulung und laufende Weiterentwicklung",
+        "Wir begleiten einen abgegrenzten Pilotbetrieb, vermitteln Mitarbeitern die Möglichkeiten und Grenzen der eingesetzten Werkzeuge und stimmen Zuständigkeiten für den späteren Betrieb ab. Erfahrungen aus dem Pilotprojekt helfen, über den weiteren Ausbau zu entscheiden."
+      ]
     ],
     "products": [],
     "claim": "computer",
     "chip": null,
-    "question": "Wo bringt KI Ihnen heute wirklich etwas, und wo gefährdet sie vertrauliche Daten?",
-    "cardText": "Wir prüfen mit Ihnen, welche Aufgaben sich sinnvoll automatisieren lassen, klären vorab, welche Daten die künstliche Intelligenz (KI) sehen darf (Datenschutz und Berechtigungen), und führen sie mit klaren Zuständigkeiten ein."
+    "question": "Wo kann KI Ihnen wirklich Arbeit abnehmen – und wie behalten Sie die Kontrolle?",
+    "cardText": "Von der KI-Strategie über ChatGPT und Microsoft Copilot bis zu individuellen Assistenten und Agenten: Wir beraten Sie herstellerübergreifend, entwickeln passende Lösungen und planen deren sicheren Einsatz im Unternehmen."
   }
 ];
