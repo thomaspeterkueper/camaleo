@@ -37,7 +37,7 @@ export default async function ServicePage({params}) {
     <PracticeExamples slug={slug} />
     <RelatedOffers slug={slug} />
     {area && faqs[slug]?.length > 0 && <section className="wrap section"><h2>Häufige Fragen</h2><div className="topics">{faqs[slug].map(([q, a]) => <article key={q}><h3>{q}</h3><p>{a}</p></article>)}</div><p><Link href="/wissen">Weitere Praxisfragen →</Link></p></section>}
-    {knowledgeGuides.some(g => g.service === slug) && <section className="wrap section related-offers"><h2>Wissen &amp; Praxis</h2><ul className="offer-links">{knowledgeGuides.filter(g => g.service === slug).map(g => <li key={g.slug}><Link href={'/wissen/' + g.slug}>{g.title}<span aria-hidden="true">→</span></Link></li>)}</ul></section>
+    {knowledgeGuides.some(g => g.service === slug) && <section className="wrap section related-offers"><h2>Wissen &amp; Praxis</h2><ul className="offer-links">{knowledgeGuides.filter(g => g.service === slug).map(g => <li key={g.slug}><Link href={'/wissen/' + g.slug}>{g.title}<span aria-hidden="true">→</span></Link></li>)}</ul></section>}
     {related.length > 0 && <section className="band"><div className="wrap section"><h2>{area ? 'Passende Technologien' : 'Zugehörige Leistungen'}</h2><div className="cards">{related.map(other=><Link className="service" key={other.slug} href={'/'+other.slug}><h3>{other.name}</h3><p>{other.headline}</p><span className="more">Mehr erfahren →</span></Link>)}</div></div></section>}
   </>;
 }
