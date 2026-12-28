@@ -1,5 +1,5 @@
 /* Start page. Colour comes only from the three terms of the claim, in the tones of the logo. */
-:root{--hex-people:#fbb530;--hex-media:#d3222a;--hex-computer:#67b7fb;--hex-ink:#1f262c}
+:root{--hex-people:#fdc059;--hex-media:#ed5149;--hex-computer:#85c5fc;--hex-ink:#1f262c}
 .home-hero{padding-block:clamp(32px,5vw,64px)}
 .home-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(32px,5vw,72px);align-items:center}
 .home-hero h1{font-size:clamp(2.7rem,5.6vw,4.6rem);font-weight:600;line-height:1.04;letter-spacing:-.03em;margin-bottom:24px;text-wrap:balance}
@@ -7,16 +7,14 @@
 .home-link{color:var(--brand-blue);font-weight:650;text-underline-offset:5px;text-decoration-thickness:1px}
 .home-link:hover{text-decoration-thickness:2px}
 
-.hexagons{display:block;width:100%;max-width:560px;height:auto;margin-inline:auto;overflow:visible}
+.hexagons{display:block;width:100%;max-width:600px;height:auto;margin-inline:auto;overflow:visible}
 .hex{text-decoration:none;fill:var(--hex-ink)}
-.hex-people polygon{fill:var(--hex-people)}.hex-media polygon{fill:var(--hex-media)}.hex-computer polygon{fill:var(--hex-computer)}
-.hex-media{fill:#fff}
-.hex text{font-size:23px;font-weight:500}
-.hex-name{font-family:var(--font-heading),system-ui,sans-serif;font-size:42px;font-weight:600;letter-spacing:-.02em}
+.hex text{font-size:22px;font-weight:500}
+.hex-name{font-family:var(--font-heading),system-ui,sans-serif;font-size:38px;font-weight:600;letter-spacing:-.02em}
 .hex polygon{stroke:transparent;stroke-width:5;stroke-linejoin:round}
 .hex:hover polygon,.hex:focus-visible polygon{stroke:var(--brand-ink)}
 .hex:focus-visible{outline:none}
-.hex-ring{fill:none;stroke:#8b9298;stroke-width:4;pointer-events:none}
+.hex-ring{pointer-events:none}
 
 .home-services{background:#f5f6f8}
 .home-services h2,#beratungsangebote>h2{margin-bottom:36px}
@@ -78,6 +76,7 @@
   .home-hero-grid,.home-steps,.home-checks,.home-contact-grid{grid-template-columns:minmax(0,1fr)}
   .home-hero{padding-block:28px 40px}
   .home-hero h1{margin-bottom:16px}
+  .hex text{font-size:25px}
   .home-hero .lead{margin-bottom:22px}
   .home-tools{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
