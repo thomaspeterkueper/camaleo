@@ -30,3 +30,15 @@ footer{background:#303943}
 .area-cards .claim-people{--claim:var(--brand-people)}.area-cards .claim-media{--claim:var(--brand-media)}.area-cards .claim-computer{--claim:var(--brand-computer)}
 .area-cards .decision-card:hover{border-top-color:var(--claim)}.area-cards .card-question{font-size:clamp(1.15rem,1.6vw,1.4rem);line-height:1.32;margin:0;color:var(--brand-ink)}.area-cards .card-title{font-size:.92rem;font-weight:750;margin:0;color:var(--brand-blue)}.area-cards .card-copy{font-size:.96rem;line-height:1.65;margin:0}.card-bottom{margin-top:auto;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding-top:10px}.tech-chip{display:inline-block;border:1px solid #d9e2e8;border-left:3px solid var(--claim);border-radius:5px;padding:4px 9px;background:#f7f9fa;font-size:.78rem;color:#323b43;font-weight:600}.card-bottom .more{margin-top:0;font-size:.91rem}
 @media(max-width:950px){.area-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.area-cards{grid-template-columns:1fr}.area-cards .decision-card{padding:20px}}
+
+/* Detail pages: calmer editorial hierarchy, without changing the home hero or cards. */
+.detail-hero{padding-block:clamp(32px,5vw,64px)}
+.detail-hero .back{margin-bottom:20px}
+.detail-hero .eyebrow{margin-bottom:12px}
+.detail-hero h1{font-size:clamp(1.85rem,3.1vw,2.65rem);font-weight:600;line-height:1.2;letter-spacing:-.025em;max-width:980px;margin-bottom:12px;overflow-wrap:break-word}
+.detail-hero h2{font-size:clamp(1.15rem,1.8vw,1.55rem);font-weight:500;line-height:1.4;letter-spacing:-.01em;max-width:880px;color:#425c67;margin-bottom:18px;overflow-wrap:break-word}
+.detail-hero .lead{font-size:clamp(1rem,1.4vw,1.125rem);line-height:1.7;max-width:78ch;margin-bottom:22px}
+.detail-hero~section h2{font-size:clamp(1.45rem,2.3vw,1.9rem);font-weight:600;line-height:1.3;letter-spacing:-.02em}
+.detail-hero~section h3{font-size:clamp(1.1rem,1.5vw,1.25rem);font-weight:600;line-height:1.35;letter-spacing:-.01em}
+.detail-hero~section .topics h3{margin-bottom:12px}
+@media(max-width:600px){.detail-hero .back{margin-bottom:16px}.detail-hero .eyebrow{margin-bottom:10px}.detail-hero h1{margin-bottom:10px}.detail-hero h2{margin-bottom:14px}}
