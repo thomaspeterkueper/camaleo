@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { contentPaths } from '../app/route-catalog.js';
 import { isIndexingAllowed } from '../app/indexing-policy.js';
 import { partnerOffers, publicPartnerUrl } from '../app/partner-offers.mjs';
@@ -10,6 +11,17 @@ assert.equal(publicPartnerUrl('https://example.com/ref?code=test'), 'https://exa
 const origin = 'http://127.0.0.1:3000';
 const routeSet = new Set(contentPaths);
 assert.equal(routeSet.size, contentPaths.length, 'duplicate routes');
+// Shared with CES-SALES-0001. No network access or live intake is involved.
+const intakeCatalog = JSON.parse(readFileSync(new URL('../docs/contracts/camaleo-website-intake-v1.json', import.meta.url), 'utf8'));
+assert.equal(intakeCatalog.version, 1);
+assert.equal(intakeCatalog.source, 'camaleo-website');
+for (const [offer, intents] of Object.entries(intakeCatalog.offers)) {
+  assert.ok(routeSet.has('/' + offer), 'CES offer route missing: ' + offer);
+  assert.ok(intents.includes('consultation'), 'CES consultation missing: ' + offer);
+}
+assert.ok(intakeCatalog.offers.placetel.includes('referral-inquiry'));
+assert.ok(intakeCatalog.offers.hornetsecurity.includes('preregistration-inquiry'));
+for (const slug of Object.keys(partnerOffers)) assert.ok(Object.hasOwn(intakeCatalog.offers, slug), 'CES partner context missing: ' + slug);
 for (const legal of [false, true]) for (const flag of [undefined, 'false', 'true']) for (const env of [undefined, 'preview', 'development', 'production']) {
   assert.equal(isIndexingAllowed(legal, flag, env), legal && flag === 'true' && env === 'production');
 }
