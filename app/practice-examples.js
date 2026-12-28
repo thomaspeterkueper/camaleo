@@ -1,9 +1,9 @@
 import { practiceExamples } from './practice-example-data';
 
-export default function PracticeExamples({ slug }) {
+export default function PracticeExamples({ slug, tone }) {
   const examples = practiceExamples[slug];
   if (!examples?.length) return null;
-  return <section className="wrap section practice-examples" aria-labelledby="practice-title">
+  return <section className={`practice-examples claim-tone-${tone}`} aria-labelledby="practice-title"><div className="wrap section">
     <h2 id="practice-title">Beispiele aus dem Unternehmensalltag</h2>
     <p className="practice-intro">Illustrative Szenarien mit angenommenen Unternehmensgrößen, keine Kundenreferenzen.</p>
     <div className={`practice-grid${examples.length === 1 ? ' practice-single' : ''}`}>
@@ -14,5 +14,5 @@ export default function PracticeExamples({ slug }) {
         <div className="practice-approach"><strong>Möglicher Ansatz</strong><p>{approach}</p></div>
       </article>)}
     </div>
-  </section>;
+  </div></section>;
 }

@@ -96,3 +96,12 @@ const symbols = {
 export function Symbol({ name }) {
   return <svg className="symbol" viewBox="-34 -34 68 68" aria-hidden="true" focusable="false">{symbols[name]}</svg>;
 }
+
+// Which symbol stands for which page (path without leading slash).
+const pageSymbols = {
+  'cloud-modern-workplace': 'sheet', datensicherung: 'drum', 'it-sicherheit': 'shield', 'it-infrastruktur': 'router', 'it-betreuung': 'screen',
+  kommunikation: 'phone', 'it-consulting': 'steps', 'websites-software': 'gear', 'ki-automatisierung': 'ki',
+  'microsoft-365': 'sheet', hornetsecurity: 'shield', placetel: 'phone', ninjaone: 'screen', unifi: 'router',
+  'microsoft-365-sicherheitscheck': 'shield', 'ki-potenzialanalyse': 'ki', 'backup-wiederherstellungscheck': 'drum', 'netzwerk-wlan-analyse': 'router', 'it-strategiecheck': 'steps'
+};
+export const symbolFor = slug => pageSymbols[slug];

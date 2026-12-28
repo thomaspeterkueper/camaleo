@@ -13,7 +13,7 @@ export default function PartnerOffer({ slug }) {
           <p>{offer.description}</p>
         </div>
         <div className="partner-actions">
-          <Link className="button" href="/#kontakt">{offer.contactLabel} <span aria-hidden="true">→</span></Link>
+          <Link className="button" href="#kontakt">{offer.contactLabel} <span aria-hidden="true">→</span></Link>
           {url && <>
             <a className="partner-link" href={url} rel="sponsored" aria-describedby="partner-disclosure">{offer.externalLabel} <span aria-hidden="true">↗</span></a>
             <p id="partner-disclosure" className="partner-disclosure">{offer.disclosure}</p>
