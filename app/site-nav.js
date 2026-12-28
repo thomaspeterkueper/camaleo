@@ -3,45 +3,51 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef } from 'react';
 
-const links = [
-  ['/#leistungen', 'Leistungen'], ['/#technologien', 'Technologien'], ['/it-consulting', 'Consulting'],
-  ['/wissen', 'Wissen & Praxis'], ['#kontakt', 'Kontakt']
-];
+// All panels are <details>, so they open without JavaScript. The script closes them on
+// Escape, on a click elsewhere and after a link was chosen.
+function useClosing() {
+  const ref = useRef(null);
+  useEffect(() => {
+    const open = () => [...ref.current?.querySelectorAll('details[open]') ?? []];
+    const onKey = event => {
+      if (event.key !== 'Escape') return;
+      const last = open().pop();
+      if (last) { last.open = false; last.querySelector('summary').focus(); }
+    };
+    const onClick = event => open().forEach(el => { if (!el.contains(event.target) || event.target.closest('a')) el.open = false; });
+    document.addEventListener('keydown', onKey);
+    document.addEventListener('click', onClick);
+    return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('click', onClick); };
+  }, []);
+  return ref;
+}
 
-// Marks the menu item of the current page. On service pages in the colour of its term
-// (tones: path -> people | media | computer), elsewhere neutral.
-function Links({ tones, technologies }) {
+// Marks the current area: service pages in the colour of their term, elsewhere neutral.
+function Items({ tones, technologies, panels, group }) {
   const path = usePathname();
-  const current = path === '/it-consulting' ? path
-    : tones[path] ? '/#leistungen'
-    : technologies.includes(path) ? '/#technologien'
-    : path.startsWith('/wissen') ? '/wissen' : null;
-  return links.map(([href, label]) => <Link key={href} href={href}
-    className={current === href ? `current claim-tone-${tones[path] ?? 'neutral'}` : undefined}
-    aria-current={current !== href ? undefined : path === href ? 'page' : 'true'}>{label}</Link>);
+  const current = path === '/it-consulting' ? path : tones[path] ? 'services'
+    : technologies.includes(path) ? 'technologies' : path.startsWith('/wissen') ? '/wissen' : null;
+  const mark = key => current === key ? `current claim-tone-${tones[path] ?? 'neutral'}` : undefined;
+  const panel = (key, label) => <details className="nav-panel" name={group}><summary className={mark(key)}>{label}</summary><div className={`panel panel-${key}`}>{panels[key]}</div></details>;
+  const page = (href, label) => <Link href={href} className={mark(href)} aria-current={path === href ? 'page' : undefined}>{label}</Link>;
+  return <>
+    {panel('services', 'Leistungen')}
+    {panel('technologies', 'Technologien')}
+    {page('/it-consulting', 'Consulting')}
+    {page('/wissen', 'Wissen & Praxis')}
+    {panel('contact', 'Kontakt')}
+  </>;
 }
 
 export function DesktopNav(props) {
-  return <nav className="nav-desktop" aria-label="Hauptnavigation"><Links {...props} /></nav>;
+  const ref = useClosing();
+  return <nav className="nav-desktop" aria-label="Hauptnavigation" ref={ref}><Items {...props} group="menu-desktop" /></nav>;
 }
 
-// <details> also opens without JavaScript; the script only closes it again.
 export function MobileMenu(props) {
-  const menu = useRef(null);
-  useEffect(() => {
-    const close = event => {
-      const el = menu.current;
-      if (!el?.open) return;
-      if (event.type === 'keydown') {
-        if (event.key === 'Escape') { el.open = false; el.querySelector('summary').focus(); }
-      } else if (!el.contains(event.target)) el.open = false;
-    };
-    document.addEventListener('keydown', close);
-    document.addEventListener('click', close);
-    return () => { document.removeEventListener('keydown', close); document.removeEventListener('click', close); };
-  }, []);
-  return <details className="nav-mobile" ref={menu}>
+  const ref = useClosing();
+  return <div className="nav-mobile" ref={ref}><details>
     <summary>Menü</summary>
-    <nav aria-label="Hauptnavigation" onClick={event => { if (event.target.closest('a')) menu.current.open = false; }}><Links {...props} /></nav>
-  </details>;
+    <nav aria-label="Hauptnavigation"><Items {...props} group="menu-mobile" /></nav>
+  </details></div>;
 }

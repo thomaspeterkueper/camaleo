@@ -4,17 +4,13 @@ import ClaimHexagons from './claim-hexagons';
 import ServicePicture, { Symbol, symbolFor } from './service-pictures';
 import { services } from './services';
 import { areas } from './areas';
+import { claims } from './claims';
 import { consultingOffers } from './consulting-offers';
 import { knowledgeGuides } from './knowledge-guides';
 import { pageMetadata, siteDescription } from './seo';
 
 export const metadata = pageMetadata('IT-Beratung und IT-Dienstleistungen für Unternehmen', siteDescription, '/');
 
-const groups = [
-  { id: 'menschen', claim: 'people', name: 'Menschen', text: 'Schützen, betreuen, beraten.' },
-  { id: 'medien', claim: 'media', name: 'Medien', text: 'Zusammenarbeiten, telefonieren, sichtbar sein.' },
-  { id: 'computer', claim: 'computer', name: 'Computer', text: 'Sichern, vernetzen, automatisieren.' }
-];
 const steps = [
   ['Verstehen', 'Wir erfassen Anforderungen, Bestand und Risiken.'],
   ['Planen', 'Wir stimmen Lösungen, Lizenzen und Umstellung mit Ihnen ab.'],
@@ -34,7 +30,7 @@ export default function Home() {
 
     <section id="leistungen" className="home-services"><div className="wrap section">
       <h2>Womit können wir Ihnen helfen?</h2>
-      <div className="claim-groups">{groups.map(g => <div className={`claim-group group-${g.claim}`} id={g.id} key={g.id}>
+      <div className="claim-groups">{claims.map(g => <div className={`claim-group group-${g.claim}`} id={g.id} key={g.id}>
         <header><h3>{g.name}</h3><p>{g.text}</p><span className="swipe-hint" aria-hidden="true">Drei Leistungen – zum Ansehen wischen</span></header>
         <div className="claim-cards">{areas.filter(a => a.claim === g.claim).map(a => <Link className={`service decision-card claim-${a.claim}`} key={a.slug} href={'/' + a.slug}>
           <ServicePicture slug={a.slug} />

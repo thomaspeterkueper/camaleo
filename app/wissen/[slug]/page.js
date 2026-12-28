@@ -21,7 +21,7 @@ export default async function GuidePage({params}) {
     <JsonLd data={[nestedBreadcrumbSchema('Wissen & Praxis', '/wissen', g.title, '/wissen/' + slug), guideSchema(g)]} />
     <section className="offer-page-intro"><div className="wrap"><Link className="back" href="/wissen">← Wissen &amp; Praxis</Link><h1>{g.title}</h1><p>{g.summary}</p></div></section>
     <div className="wrap offer-layout">
-      <nav className="offer-selector" aria-label="Weitere Fachbeiträge">{knowledgeGuides.map(other => <Link key={other.slug} href={'/wissen/' + other.slug} aria-current={other.slug === slug ? 'page' : undefined}><span>{other.title}</span><span aria-hidden="true">→</span></Link>)}</nav>
+      <nav className="offer-selector" aria-label="Weitere Fachbeiträge">{knowledgeGuides.map(other => <Link key={other.slug} scroll={false} href={'/wissen/' + other.slug} aria-current={other.slug === slug ? 'page' : undefined}><span>{other.title}</span><span aria-hidden="true">→</span></Link>)}</nav>
       <article className="knowledge-article">
         {g.sections.map(([title,text]) => <section key={title}><h2>{title}</h2><p>{text}</p></section>)}
         <section className="knowledge-check"><h2>Fragen für Ihr Unternehmen</h2><ul>{g.check.map(item => <li key={item}>{item}</li>)}</ul></section>
