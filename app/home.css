@@ -1,5 +1,4 @@
-/* Start page. Colour comes only from the three terms of the claim, in the tones of the logo. */
-:root{--hex-people:#fdc059;--hex-media:#ed5149;--hex-computer:#85c5fc;--hex-ink:#1f262c}
+/* Start page. Shared pictures, symbols and arrows are in globals.css. */
 .home-hero{padding-block:clamp(32px,5vw,64px)}
 .home-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(32px,5vw,72px);align-items:center}
 .home-hero h1{font-size:clamp(2.7rem,5.6vw,4.6rem);font-weight:600;line-height:1.04;letter-spacing:-.03em;margin-bottom:24px;text-wrap:balance}
@@ -7,10 +6,6 @@
 .home-link{color:var(--brand-blue);font-weight:650;text-decoration:none}
 .home-link:hover,.claim-group .service:hover .service-name{text-decoration:underline;text-underline-offset:4px}
 .home-hero .button{font-size:1.1rem;padding:15px 26px}
-.with-arrow::after,.home-list a::after{content:"";flex:none;display:inline-block;width:.5em;height:.5em;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);transition:translate .15s}
-.with-arrow::after{margin-left:.55em;margin-bottom:.08em}
-.button.with-arrow{align-items:center;gap:0}.button.with-arrow::after{margin-bottom:0;margin-left:.8em}
-.with-arrow:hover::after,.service:hover .with-arrow::after,.home-list a:hover::after{translate:4px 0}
 
 .hexagons{display:block;width:100%;max-width:600px;height:auto;margin-inline:auto;overflow:visible}
 .hex{text-decoration:none;fill:var(--hex-ink)}
@@ -31,18 +26,10 @@
 .claim-group header{padding:22px 24px 24px}
 .claim-group header h3{font-size:2rem;font-weight:600;margin:0 0 4px}
 .claim-group header p{margin:0;color:#425c67}
+.claim-cards{display:contents}
+.swipe-hint{display:none}
 .claim-group .service{min-height:0;display:block;border:0;border-radius:0;padding:0}
 .service-text{display:flex;flex-flow:row wrap;align-content:flex-start;align-items:baseline;gap:0 10px;padding:18px 24px 30px}
-.service-picture{display:block;width:100%;height:auto;padding:14px 22px;background:color-mix(in srgb,var(--claim) 20%,#fff)}
-.service-picture,.symbol{stroke:var(--brand-ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:#fff}
-.pic-accent{fill:var(--claim)}
-.pic-accent-line{stroke:var(--claim);stroke-width:4}
-.pic-solid,.pic-badge circle{fill:var(--brand-ink)}
-.pic-tooth{stroke-width:6;stroke-linecap:butt}
-.pic-badge path{fill:none;stroke:#fff;stroke-width:2.4}
-.pic-tick{fill:none;stroke-width:3}
-.service-picture text,.symbol text{fill:var(--brand-ink);stroke:none;font-size:13px;font-weight:600}
-.service-picture .pic-ki,.symbol .pic-ki{font-family:var(--font-heading),system-ui,sans-serif;font-size:27px}
 .claim-group .service:hover{box-shadow:none}
 .claim-group .service:hover .service-picture{background:color-mix(in srgb,var(--claim) 32%,#fff)}
 .claim-group h4{flex:1 0 100%;font-family:var(--font-heading),system-ui,sans-serif;font-size:1.28rem;font-weight:600;line-height:1.25;letter-spacing:-.01em;margin:0 0 8px;text-wrap:pretty}
@@ -53,7 +40,6 @@
 .service-tool{flex:1 0 100%;margin-top:2px;font-size:.92rem;color:#425c67}
 .service-tool::before{content:"mit "}
 
-.symbol{--claim:#c9d6e0;flex:none;width:52px;height:52px;stroke-width:3}
 
 .home-steps{list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,36px);margin:0;padding:0}
 .home-steps li{counter-increment:step;position:relative}
@@ -70,7 +56,7 @@
 .home-list li{border-bottom:1px solid #dfe5ea}
 .home-list li:last-child{border-bottom:0}
 .home-list a{display:flex;align-items:center;gap:18px;padding:14px 8px 14px 0;text-decoration:none;color:var(--brand-blue)}
-.list-text{flex:1;max-width:66ch;margin-right:auto}
+.list-text{flex:1;min-width:0;overflow-wrap:break-word;hyphens:auto;max-width:66ch;margin-right:auto}
 .home-list a::after{margin-left:auto}
 .home-list li:first-child a{padding-top:2px}
 .home-list strong{display:block;font-size:1.06rem;font-weight:650;color:var(--brand-blue)}
@@ -101,19 +87,28 @@
   .claim-groups{grid-template-columns:1fr;grid-template-rows:none;gap:28px}
   .claim-group{display:block;grid-row:auto}
   .claim-group .service{display:grid;grid-template-columns:300px minmax(0,1fr);align-items:stretch;border-top:1px solid #dfe5ea}
-  .service-picture{height:100%}
+  .claim-group .service-picture{height:100%}
   .home-tools{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:760px){
   .home-hero-grid,.home-steps,.home-checks,.home-contact-grid{grid-template-columns:minmax(0,1fr)}
-  .claim-group .service{display:block;border-top:0}
-  .service-picture{height:auto}
+  /* Phone: three cards per term side by side, so the page stays short and the pictures stay large. */
+  .claim-group header{padding:18px 20px 16px}
+  .swipe-hint{display:block;margin-top:6px;font-size:.92rem;font-weight:650;color:var(--brand-ink)}
+  .claim-cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:var(--claim) transparent}
+  .claim-group .service{display:block;flex:0 0 86%;scroll-snap-align:start;border-top:0}
+  .claim-group .service+.service{border-left:1px solid #dfe5ea}
+  .claim-group .service-picture{height:auto}
+  .service-text{padding:16px 20px 22px}
+  .home-checks-box .list-text>span{display:none}
   .home-hero{padding-block:28px 40px}
   .home-hero h1{margin-bottom:16px}
   .hex text{font-size:25px}
   .home-hero .lead{margin-bottom:22px}
-  .home-tools{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .home-tools li:last-child:nth-child(odd){grid-column:1/-1}
+  .home-tools{grid-template-columns:minmax(0,1fr);gap:10px}
+  .home-tools a{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px;align-items:center;padding:12px 16px}
+  .home-tools .symbol{width:44px;height:44px;grid-row:span 2;margin:0}
+  .home-tools strong{margin:0;align-self:end}.home-tools span{align-self:start}
   .home-steps{gap:0}
   .home-steps li{display:grid;grid-template-columns:58px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:18px;padding-bottom:26px}
   .home-steps li:last-child{padding-bottom:0}
@@ -122,5 +117,4 @@
   .home-list a{gap:14px}
   .home-list .symbol{width:42px;height:42px}
 }
-@media(max-width:420px){.home-tools a{padding:16px}.home-tools strong{font-size:1.15rem;overflow-wrap:anywhere}}
 @media(prefers-reduced-motion:reduce){.with-arrow::after,.home-list a::after{transition:none}}

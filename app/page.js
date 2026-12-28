@@ -39,12 +39,12 @@ export default function Home() {
     <section id="leistungen" className="home-services"><div className="wrap section">
       <h2>Womit können wir Ihnen helfen?</h2>
       <div className="claim-groups">{groups.map(g => <div className={`claim-group group-${g.claim}`} id={g.id} key={g.id}>
-        <header><h3>{g.name}</h3><p>{g.text}</p></header>
-        {areas.filter(a => a.claim === g.claim).map(a => <Link className={`service decision-card claim-${a.claim}`} key={a.slug} href={'/' + a.slug}>
+        <header><h3>{g.name}</h3><p>{g.text}</p><span className="swipe-hint" aria-hidden="true">Drei Leistungen – zum Ansehen wischen</span></header>
+        <div className="claim-cards">{areas.filter(a => a.claim === g.claim).map(a => <Link className={`service decision-card claim-${a.claim}`} key={a.slug} href={'/' + a.slug}>
           <ServicePicture slug={a.slug} />
           <div className="service-text"><h4>{a.homeQuestion}</h4><p>{a.homeText}</p>
             <span className="service-name with-arrow">{a.name}</span>{a.chip && <span className="service-tool">{a.chip}</span>}</div>
-        </Link>)}
+        </Link>)}</div>
       </div>)}</div>
     </div></section>
 

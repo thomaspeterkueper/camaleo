@@ -22,7 +22,7 @@ Startseite: kurze Entscheider-Frage und höchstens zwei Sätze (`homeQuestion`, 
 | SPF / DKIM / DMARC | Verfahren, die das Risiko gefälschter Nachrichten im eigenen Domainnamen reduzieren |
 
 ## Claim-Farben
-Startseite: Leistungen unter den drei Begriffen des Claims gruppiert, je drei pro Begriff; Orange = Menschen (3, 5, 7), Rot = Medien (1, 6, 8), Blau = Computer (2, 4, 9). Desktop drei Spalten, darunter untereinander. Keine Hersteller-Farbzuordnung. Farben sind nicht die einzige Informationsquelle.
+Kopfzeile immer sichtbar; auf dem Handy mit Anruf-Taste und Menü. Leistungsseiten übernehmen Bild und Farbe ihres Begriffs. Startseite: Leistungen unter den drei Begriffen des Claims gruppiert, je drei pro Begriff; Orange = Menschen (3, 5, 7), Rot = Medien (1, 6, 8), Blau = Computer (2, 4, 9). Desktop drei Spalten, Tablet untereinander, Handy je Begriff drei Karten zum Wischen. Keine Hersteller-Farbzuordnung. Farben sind nicht die einzige Informationsquelle.
 
 ## Quellen und Freigabe
 - Microsoft Learn: https://learn.microsoft.com/de-de/microsoft-365/backup/backup-overview

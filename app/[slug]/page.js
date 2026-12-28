@@ -4,6 +4,7 @@ import { services } from '../services';
 import { areas } from '../areas';
 import ServiceWorkflow from '../service-workflow';
 import ServiceDiagram from '../service-diagram';
+import ServicePicture from '../service-pictures';
 import PracticeExamples from '../practice-examples';
 import { RelatedOffers } from '../offer-links';
 import { entryMetadata, serviceSchema, breadcrumbSchema } from '../seo';
@@ -12,6 +13,7 @@ import { knowledgeGuides } from '../knowledge-guides';
 import JsonLd from '../json-ld';
 import PartnerOffer from '../partner-offer';
 
+const claimNames = { people: 'Menschen', media: 'Medien', computer: 'Computer' };
 const entries = [...areas, ...services];
 export const dynamicParams = false;
 export function generateStaticParams() { return entries.map(({slug}) => ({slug})); }
@@ -28,7 +30,7 @@ export default async function ServicePage({params}) {
   const related = area ? services.filter(p => area.products.includes(p.slug)) : areas.filter(a => a.products.includes(s.slug));
   return <>
     <JsonLd data={[breadcrumbSchema(s.name, '/' + s.slug), ...(area ? [serviceSchema(area)] : [])]} />
-    <section className="hero detail-hero"><div className="wrap"><Link className="back" href={area ? '/#leistungen' : '/#technologien'}>← {area ? 'Alle Leistungen' : 'Alle Technologien'}</Link><p className="eyebrow">{area ? 'Leistungsbereich' : 'Technologie'}</p><h1>{s.name}</h1><h2>{s.headline}</h2><p className="lead">{s.intro}</p><Link className="button" href="/#kontakt">Beratung anfragen →</Link></div></section>
+    <section className={`hero detail-hero${area ? ' claim-tone-' + area.claim : ''}`}><div className={`wrap${area ? ' detail-hero-grid' : ''}`}><div><Link className="back" href={area ? '/#leistungen' : '/#technologien'}>← {area ? 'Alle Leistungen' : 'Alle Technologien'}</Link><p className="eyebrow">{area ? claimNames[area.claim] : 'Technologie'}</p><h1>{s.name}</h1><h2>{s.headline}</h2><p className="lead">{s.intro}</p><Link className="button" href="/#kontakt">Beratung anfragen →</Link></div>{area && <ServicePicture slug={slug} />}</div></section>
     {!area && <PartnerOffer slug={slug} />}
     <ServiceDiagram entry={s} />
     {area && <ServiceWorkflow area={area} />}
