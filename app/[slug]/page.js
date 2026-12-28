@@ -10,6 +10,7 @@ import { entryMetadata, serviceSchema, breadcrumbSchema } from '../seo';
 import { faqs } from '../faq';
 import { knowledgeGuides } from '../knowledge-guides';
 import JsonLd from '../json-ld';
+import PartnerOffer from '../partner-offer';
 
 const entries = [...areas, ...services];
 export const dynamicParams = false;
@@ -28,6 +29,7 @@ export default async function ServicePage({params}) {
   return <>
     <JsonLd data={[breadcrumbSchema(s.name, '/' + s.slug), ...(area ? [serviceSchema(area)] : [])]} />
     <section className="hero detail-hero"><div className="wrap"><Link className="back" href={area ? '/#leistungen' : '/#technologien'}>← {area ? 'Alle Leistungen' : 'Alle Technologien'}</Link><p className="eyebrow">{area ? 'Leistungsbereich' : 'Technologie'}</p><h1>{s.name}</h1><h2>{s.headline}</h2><p className="lead">{s.intro}</p><Link className="button" href="/#kontakt">Beratung anfragen →</Link></div></section>
+    {!area && <PartnerOffer slug={slug} />}
     <ServiceDiagram entry={s} />
     {area && <ServiceWorkflow area={area} />}
     <section className="wrap section"><h2>{area ? 'Unsere Schwerpunkte' : 'Unsere Beratungsthemen'}</h2><div className="topics">{s.topics.map(topic => {

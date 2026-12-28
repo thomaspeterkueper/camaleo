@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict';
 import { contentPaths } from '../app/route-catalog.js';
 import { isIndexingAllowed } from '../app/indexing-policy.js';
+import { partnerOffers, publicPartnerUrl } from '../app/partner-offers.mjs';
+
+for (const value of [null, undefined, '', 'javascript:alert(1)', '//example.com', 'http://example.com', 'https://user:pass@example.com', ' https://example.com', 'https://example.com/#fragment']) assert.equal(publicPartnerUrl(value), null);
+assert.equal(publicPartnerUrl('https://example.com/ref?code=test'), 'https://example.com/ref?code=test');
 
 // This check intentionally targets only the local, non-indexable build.
 const origin = 'http://127.0.0.1:3000';
@@ -36,6 +40,19 @@ for (const path of contentPaths) {
   for (const match of html.matchAll(/<a\b[^>]*href="(\/(?!\/)[^"]*)"/gi)) {
     const target = new URL(match[1], origin).pathname;
     assert.ok(routeSet.has(target), path + ': invalid internal route ' + target);
+  }
+  const partner = partnerOffers[path.slice(1)];
+  if (partner) {
+    assert.match(html, /<section\b[^>]*aria-labelledby="partner-offer-title"/, path + ': partner CTA missing');
+    assert.ok(html.includes(partner.contactLabel), path + ': partner contact missing');
+    const url = publicPartnerUrl(partner.publicUrl);
+    const anchor = [...html.matchAll(/<a\b[^>]*>/gi)].map(m => m[0]).find(tag => attribute(tag, 'aria-describedby') === 'partner-disclosure');
+    if (url) {
+      assert.ok(anchor && attribute(anchor, 'rel')?.split(/\s+/).includes('sponsored'), path + ': partner link not qualified');
+      assert.ok(html.includes('id="partner-disclosure"'), path + ': partner disclosure missing');
+    } else {
+      assert.equal(anchor, undefined, path + ': unconfigured external partner link');
+    }
   }
   console.log('SEO preview OK:', path);
 }

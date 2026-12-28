@@ -19,3 +19,9 @@
 - [x] Fünf Beratungsangebote und fünf Fachbeiträge als eigenständige Routen vorbereitet; zentrale Routenliste und lokale SEO/GEO-Prüfung ergänzt.
 - [ ] Persönliche Autorenprofile und belegbare freigegebene Projektreferenzen ergänzen; tatsächlichen Einsatzradius und regionale Daten bestätigen.
 - [ ] Browser-/Tastaturprüfung und reale Performance-Messung am integrierten Stand, alte URLs anhand der öffentlichen Website inventarisieren.
+
+## Partnervermittlung (28.12.2026)
+- [x] Partner-CTA für Placetel und Hornetsecurity, getrennt von neutralen Herstellerquellen; Kontakt über den vorhandenen Kontaktbereich. Silver-Partner-Status am 16.12.2026 vom Inhaber mitgeteilt; vor Livegang Aktualität nochmals bestätigen.
+- [ ] Placetel: vom Inhaber den tatsächlich provisionsberechtigten, für die öffentliche Website freigegebenen persönlichen Link und die Programmbedingungen bestätigen lassen. Kein allgemeiner Herstellerlink als vermeintlicher Affiliate-Link.
+- [ ] Hornetsecurity: Verfahren und Zuständigkeit für die Kundenvorregistrierung bestätigen; wenn nur im Partnerportal möglich, bleibt die Website bei der Kontakt-CTA. Nur einen ausdrücklich öffentlichen Kundenlink eintragen.
+- [ ] Bei Freigabe ausschließlich bestätigte öffentliche URLs in `app/partner-offers.mjs` eintragen; Ziel/Weiterleitungen, Linkfunktion, sichtbare Vergütungshinweise, Partnerbedingungen, Datenschutz und mögliche Informationspflichten prüfen. Keine Portal-Logins, Zugangsdaten, Kundendaten, automatischen Registrierungen oder Tracking-Parameter selbst generieren. Externe Partner-Links tragen `rel="sponsored"`.

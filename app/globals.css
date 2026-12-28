@@ -221,3 +221,14 @@ footer{background:#303943}
 .knowledge-check{background:#eef4f8;border-left:3px solid var(--brand-blue);padding:16px 20px}
 .knowledge-check ul{margin:8px 0 0;padding-left:20px}
 @media(max-width:650px){.knowledge-index{grid-template-columns:1fr}}
+
+/* Compact partner handoff, separate from neutral manufacturer information. */
+.partner-offer{padding-block:clamp(20px,3vw,32px) 0}
+.partner-panel{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:clamp(16px,3vw,32px);border:1px solid #dfe5eb;border-left:3px solid var(--brand-blue);border-radius:8px;background:#f8fafc;padding:clamp(18px,2.7vw,28px)}
+.detail-hero~.partner-offer h2{font-size:clamp(1.15rem,1.7vw,1.4rem);line-height:1.35;font-weight:600;margin:0 0 8px}
+.partner-panel p{margin:0;color:#425c67;font-size:.96rem;line-height:1.6}
+.partner-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px;justify-self:end;max-width:100%;min-width:0}
+.partner-actions .button{align-items:center;justify-content:space-between;gap:12px;padding:10px 15px;font-size:.93rem;line-height:1.4;max-width:100%;overflow-wrap:anywhere}
+.partner-actions .partner-link{color:var(--brand-blue);font-weight:600;font-size:.92rem;overflow-wrap:anywhere}
+.partner-actions p.partner-disclosure{font-size:.82rem;line-height:1.5;max-width:45ch}
+@media(max-width:680px){.partner-panel{grid-template-columns:1fr}.partner-actions{justify-self:start}}
