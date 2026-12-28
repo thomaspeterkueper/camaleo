@@ -327,8 +327,8 @@ footer{border-top:1px solid #56616c}
 .footer{padding-block:24px}
 /* Text version of the brand for dark ground; red lightened so it stays readable. */
 .footer-mark{display:inline-grid;font-family:var(--font-heading),system-ui,sans-serif;text-decoration:none;line-height:1.1}
-.footer-name{font-size:2.65rem;font-weight:700;letter-spacing:.107em;margin-right:-.107em;color:#eef1f3}
-.footer-claim{font-size:1.2rem;font-weight:500}
+.footer-name{font-size:1.6rem;font-weight:700;letter-spacing:.107em;margin-right:-.107em;color:#eef1f3}
+.footer-claim{font-size:.725rem;font-weight:600;letter-spacing:-.005em}
 .footer-claim span:nth-child(1){color:var(--hex-people)}.footer-claim span:nth-child(2){color:#ff7d74}.footer-claim span:nth-child(3){color:var(--hex-computer)}
 .footer .legal-nav{margin-left:auto}
 @media(max-width:760px){.contact-grid{grid-template-columns:minmax(0,1fr)}.footer .legal-nav{margin-left:0;width:100%}}
