@@ -8,17 +8,25 @@ const links = [
   ['/wissen', 'Wissen & Praxis'], ['/#kontakt', 'Kontakt']
 ];
 
-function Links() {
+// Marks the menu item of the current page. On service pages in the colour of its term
+// (tones: path -> people | media | computer), elsewhere neutral.
+function Links({ tones, technologies }) {
   const path = usePathname();
-  return links.map(([href, label]) => <Link key={href} href={href} aria-current={path === href ? 'page' : undefined}>{label}</Link>);
+  const current = path === '/it-consulting' ? path
+    : tones[path] ? '/#leistungen'
+    : technologies.includes(path) ? '/#technologien'
+    : path.startsWith('/wissen') ? '/wissen' : null;
+  return links.map(([href, label]) => <Link key={href} href={href}
+    className={current === href ? `current claim-tone-${tones[path] ?? 'neutral'}` : undefined}
+    aria-current={current !== href ? undefined : path === href ? 'page' : 'true'}>{label}</Link>);
 }
 
-export function DesktopNav() {
-  return <nav className="nav-desktop" aria-label="Hauptnavigation"><Links /></nav>;
+export function DesktopNav(props) {
+  return <nav className="nav-desktop" aria-label="Hauptnavigation"><Links {...props} /></nav>;
 }
 
 // <details> also opens without JavaScript; the script only closes it again.
-export function MobileMenu() {
+export function MobileMenu(props) {
   const menu = useRef(null);
   useEffect(() => {
     const close = event => {
@@ -34,6 +42,6 @@ export function MobileMenu() {
   }, []);
   return <details className="nav-mobile" ref={menu}>
     <summary>Menü</summary>
-    <nav aria-label="Hauptnavigation" onClick={event => { if (event.target.closest('a')) menu.current.open = false; }}><Links /></nav>
+    <nav aria-label="Hauptnavigation" onClick={event => { if (event.target.closest('a')) menu.current.open = false; }}><Links {...props} /></nav>
   </details>;
 }
