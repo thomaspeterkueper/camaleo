@@ -3,7 +3,7 @@ import { consultingOffers } from './consulting-offers';
 
 function OfferLinks({ offers }) {
   return <ul className="offer-links">{offers.map(offer => (
-    <li key={offer.slug}><Link href={`/beratungsangebote#${offer.slug}`}>{offer.name}<span aria-hidden="true">→</span></Link></li>
+    <li key={offer.slug}><Link href={`/beratungsangebote/${offer.slug}`}>{offer.name}<span aria-hidden="true">→</span></Link></li>
   ))}</ul>;
 }
 

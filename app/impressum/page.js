@@ -1,6 +1,7 @@
+import { pageMetadata } from '../seo';
 import { operator as o } from '../legal-data';
 
-export const metadata = { title: 'Impressum' };
+export const metadata = pageMetadata('Impressum', 'Anbieterkennzeichnung und Kontaktangaben von CAMALEO.', '/impressum');
 
 export default function Impressum() {
   return <article className="wrap section legal">
